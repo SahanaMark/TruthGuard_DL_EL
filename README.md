@@ -5,7 +5,7 @@ A local evidence workspace for cited policy answers, claim verification and sele
 ## Start the application
 
 ```powershell
-cd D:\ONGOING_PROJECT\TruthGuard
+# Run from the repository root (the folder containing this README).
 .\.venv\Scripts\python.exe scripts/run_app.py
 ```
 
