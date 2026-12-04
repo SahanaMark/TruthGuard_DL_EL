@@ -1,0 +1,61 @@
+{
+  "examples": [
+    {
+      "claim": "Employees receive 24 days of annual leave.",
+      "expected_relation": "supported",
+      "model_prediction": "supported",
+      "probabilities": {
+        "contradicted": 0.019151888311932985,
+        "supported": 0.9128584573781087,
+        "insufficient_evidence": 0.0679896543099583
+      },
+      "run_id": "3d49160867cc4d09bc83e2c2e5ffd570",
+      "event_count": 6
+    },
+    {
+      "claim": "Employees receive no annual leave.",
+      "expected_relation": "contradicted",
+      "model_prediction": "contradicted",
+      "probabilities": {
+        "contradicted": 0.932955878838726,
+        "supported": 0.02459609937797355,
+        "insufficient_evidence": 0.04244802178330047
+      },
+      "run_id": "305dc6e589eb482c8e2a8d5c7dfc6a92",
+      "event_count": 6
+    },
+    {
+      "claim": "The company has 400 employees.",
+      "expected_relation": "insufficient_evidence",
+      "model_prediction": "insufficient_evidence",
+      "probabilities": {
+        "contradicted": 0.003472909106169344,
+        "supported": 0.0016380976710561278,
+        "insufficient_evidence": 0.9948889932227747
+      },
+      "run_id": "34ce8d1404e3497189bc0c8781a4d536",
+      "event_count": 6
+    }
+  ],
+  "library": {
+    "documents": 6,
+    "vectors": 96,
+    "dimension": 384,
+    "index_type": "IndexFlatIP",
+    "metric": "Inner product on L2-normalized vectors (cosine similarity)",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "normalization": "l2",
+    "index_bytes": 147501,
+    "chunk_settings": {
+      "preprocessing": "sentence-pages-v1",
+      "target_words": 180,
+      "overlap_words": 30,
+      "token_limit": 256,
+      "pypdf": "6.21.4"
+    },
+    "integrity": "SHA-256 verified"
+  },
+  "vector_norm": 1.0,
+  "scope": "Execution checks and illustrative probes, not an accuracy benchmark"
+}

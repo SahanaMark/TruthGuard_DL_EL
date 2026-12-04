@@ -1,0 +1,10 @@
+{
+    "model": "DeBERTa-v3-base",
+    "training_samples": 100000,
+    "validation_samples": 63054,
+    "test_samples": 55197,
+    "accuracy": 0.9041071072703226,
+    "macro_f1": 0.8693884335277192,
+    "macro_precision": 0.869266568860338,
+    "macro_recall": 0.8696333017793711
+}

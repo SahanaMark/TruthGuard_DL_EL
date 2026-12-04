@@ -1,0 +1,36 @@
+{
+  "metric": "source_page_recall_at_k",
+  "k": 1,
+  "queries": 4,
+  "recall": 1.0,
+  "records": [
+    {
+      "query": "How many days of paid annual leave do employees receive?",
+      "recall": 1.0,
+      "retrieved_ids": [
+        "1a792c988059ee8dfc7eebdc717efe8ed464fa7db178f3912537d25bc476222d"
+      ]
+    },
+    {
+      "query": "When do carried forward leave days expire?",
+      "recall": 1.0,
+      "retrieved_ids": [
+        "cc9eeb38c0a44484e07e2d63a9ba9b5a78d43a495d948635f1f63ecd88ca782b"
+      ]
+    },
+    {
+      "query": "What receipts are needed for travel reimbursement?",
+      "recall": 1.0,
+      "retrieved_ids": [
+        "5280668f874970c8c169ca40418c77f61a0630e847fc5161ff191dccb0dc2005"
+      ]
+    },
+    {
+      "query": "What is the maximum hotel reimbursement per night?",
+      "recall": 1.0,
+      "retrieved_ids": [
+        "8922863adc263b231d9ae807f90b6f7534357c0adf8f5cf4cb71b32ea6c95c5a"
+      ]
+    }
+  ]
+}

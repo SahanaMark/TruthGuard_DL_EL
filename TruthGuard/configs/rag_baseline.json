@@ -1,0 +1,19 @@
+{
+  "baseline_id": "A_ordinary_rag_2026_10_29",
+  "prompt_version": "cited-rag-v1",
+  "generator_provider": "gemini",
+  "requested_generator_model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "retrieval_k": 6,
+  "request_timeout_seconds": 45,
+  "sdk_request_attempts": 1,
+  "source_snapshot": "data/policy_corpus/snapshots/as_of_2026-10-29",
+  "knowledge_base": "data/company_policy_kb",
+  "embedding_model_metadata": "models/embedding_model/model.json",
+  "dependency_lock": "requirements-rag-lock.txt",
+  "live_smoke_summary": "reports/rag_baseline_summary.json",
+  "claim_verification_enabled": false,
+  "automatic_temporal_filtering_enabled": false,
+  "note": "Recorded baseline settings, not an auto-loaded configuration file. Effective model IDs and corpus generations are logged per request."
+}

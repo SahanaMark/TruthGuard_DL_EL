@@ -1,0 +1,6 @@
+[
+  {"query": "How many days of paid annual leave do employees receive?", "relevant": [{"source": "leave_policy.md", "page": 1}]},
+  {"query": "When do carried forward leave days expire?", "relevant": [{"source": "leave_policy.md", "page": 1}]},
+  {"query": "What receipts are needed for travel reimbursement?", "relevant": [{"source": "travel_policy.md", "page": 1}]},
+  {"query": "What is the maximum hotel reimbursement per night?", "relevant": [{"source": "travel_policy.md", "page": 1}]}
+]

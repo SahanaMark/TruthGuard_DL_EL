@@ -1,0 +1,43 @@
+{
+  "request_id": "c48dee9c0f6146768e9b54d7a73629a1",
+  "timestamp": "2026-10-29T07:27:13.995953+00:00",
+  "baseline": "ordinary_rag_unverified",
+  "prompt_version": "cited-rag-v1",
+  "generation": "1c59ce613c304b98ac3a331c199d77c7",
+  "model": "gemini-3.5-flash-lite",
+  "model_version": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 131,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1918,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1918
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2049,
+    "traffic_type": null
+  },
+  "status": "answered",
+  "answer": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. [1]",
+  "retrieval_seconds": 0.26842939999187365,
+  "generation_seconds": 6.690738800039981,
+  "total_seconds": 6.959210300003178,
+  "cited_sources": [
+    {
+      "source": "AVL-FIN-002_v2.0.md",
+      "section": "3 Domestic accommodation limits",
+      "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612"
+    }
+  ],
+  "tests_passed": 63,
+  "limitation": "One live smoke test; no claim-verification or answer-quality benchmark."
+}

@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-11-20T15:19:15.468100+00:00",
+  "kind": "software_smoke_not_accuracy_evaluation",
+  "checks": [
+    {
+      "kind": "search",
+      "run_id": "8b664832234a41319dcbb30c1e206b4b",
+      "seconds": 0.150011799999902,
+      "status": "passed"
+    },
+    {
+      "kind": "verify",
+      "run_id": "47a9c0005a334bb6af862b744c0e715a",
+      "seconds": 0.3918129999997291,
+      "status": "passed"
+    },
+    {
+      "kind": "upload",
+      "run_id": "4181c4805795452385d79bb798bd7720",
+      "seconds": 0.2137296000000788,
+      "status": "passed"
+    },
+    {
+      "kind": "search",
+      "run_id": "c847e5395ea94861bed5026e292b70f4",
+      "seconds": 0.09996719999980996,
+      "status": "passed"
+    },
+    {
+      "kind": "verify",
+      "run_id": "1f5c4b9ea33c4924afb876bb463c596f",
+      "seconds": 0.28654340000002776,
+      "status": "passed"
+    },
+    {
+      "kind": "ask",
+      "run_id": "4e185574220241cabccd8eda6ad70782",
+      "seconds": 15.9440254000001,
+      "status": "passed"
+    },
+    {
+      "kind": "remove_document",
+      "run_id": "aa9a5ce9b6334078843922f520769718",
+      "seconds": 0.08517119999987699,
+      "status": "passed"
+    }
+  ],
+  "direct_prediction": "supported",
+  "temperature": 1.3713400079466884,
+  "controlled_final_status": "abstained",
+  "status": "passed"
+}

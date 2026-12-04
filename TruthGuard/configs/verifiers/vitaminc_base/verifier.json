@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "model_name": "DeBERTa-v3-base (VitaminC 100K)",
+  "checkpoint_folder": "../../../other models/Final_Models/DeBERTa-v3-base-100K",
+  "tokenizer_backend": "tokenizer_json",
+  "input_order": "claim_first",
+  "max_length": 256,
+  "temperature": 1.0,
+  "calibration_status": "uncalibrated",
+  "label_mapping": {
+    "0": "supported",
+    "1": "contradicted",
+    "2": "insufficient_evidence"
+  },
+  "model_sha256": {
+    "config.json": "d4cd5072f2bc4a567d3a8a1675fa35f410f2edd905a7eaa2a182b99761a0600a",
+    "model.safetensors": "2af5d2eca26f231865a56de6b587889a8e14bb38053f3188f6b5ec9977d5e2a6",
+    "tokenizer.json": "40b244adff13af033491ed93e56c53ecfc9c652cde898ac62c09eebcad940f34",
+    "tokenizer_config.json": "0dbe41323167ba5f2e1e876ccd05068318dd2378b922bdfd924a389dba3bcc7a"
+  },
+  "provenance": "Training notebook DebertaBase100k.ipynb confirms claim-first pair order, maximum length 256, and tals/vitaminc training on 100000 examples. No policy calibration has been fitted."
+}

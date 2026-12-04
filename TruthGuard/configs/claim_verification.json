@@ -1,0 +1,17 @@
+{
+  "stage": "C_claim_extraction_and_verification",
+  "extraction_prompt_version": "atomic-claims-v1",
+  "max_extracted_claims": 24,
+  "max_extraction_output_tokens": 4096,
+  "max_claim_characters": 1200,
+  "claim_retrieval_k": 6,
+  "evidence_selection": "top_ranked_source_section_whole_passages_v1",
+  "verifier_folder": "configs/verifiers/vitaminc_base",
+  "max_pair_tokens": 256,
+  "input_order": "claim_first",
+  "calibration_status": "uncalibrated",
+  "knowledge_base": "data/company_policy_kb",
+  "automatic_correction": false,
+  "confidence_acceptance_threshold": null,
+  "note": "Configuration record; not auto-loaded. Original baseline A remains available without --verify. Calibration on the policy domain is not established."
+}

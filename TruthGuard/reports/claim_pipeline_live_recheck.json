@@ -1,0 +1,538 @@
+{
+  "request_id": "47328e2eb9b545fb9cb75cf46357cfce",
+  "timestamp": "2026-10-30T05:20:37.421321+00:00",
+  "baseline": "ordinary_rag_unverified",
+  "prompt_version": "cited-rag-v1",
+  "generation": "1c59ce613c304b98ac3a331c199d77c7",
+  "question": "What are the standard domestic hotel ceiling and travel claim submission deadline?",
+  "search_query": "What are the standard domestic hotel ceiling and travel claim submission deadline?",
+  "retrieval_seconds": 0.4325510000344366,
+  "retrieved": [
+    {
+      "position": 8,
+      "passage_id": "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "7 Claim submission and evidence",
+      "text": "## 7 Claim submission and evidence The employee must submit the complete expense claim within 21 calendar days after the business trip ends. The submission includes the approved travel request, itinerary, itemized receipts, cost-centre allocation and any exception approvals. The clock begins on the day after the last business-travel day. A draft saved in the expense portal is not a submitted claim. A personal holiday extension does not postpone the business-trip claim deadline. If a receipt is missing, the employee submits a missing-receipt declaration with the vendor, date, amount and reason. Finance may accept declarations for incidental expenses up to INR 500 per incident, with no more than two incidents per trip. The declaration route does not apply to flights or hotel stays. A bank debit alone does not replace an itemized hotel invoice. Late claims require the manager's explanation and the Financial Controller's approval; late approval is an exception, not a new standard deadline.",
+      "score": 0.643531084060669,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 4,
+      "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "3 Domestic accommodation limits",
+      "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+      "score": 0.6346850395202637,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 10,
+      "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "9 Version selection and examples",
+      "text": "## 9 Version selection and examples The trip start date selects this policy version for the entire approved trip, including a trip ending after a later policy takes effect. The hotel ceiling, meal ceiling and claim deadline remain those attached to that trip version. A booking made before a new version's effective date does not by itself lock the old rules if the trip starts after the new effective date. Finance may record a specific nonrefundable-booking exception; it must identify the trip and the affected line item. A domestic room costing INR 7500 before separately itemized government taxes meets the standard room ceiling, subject to the other eligibility and evidence requirements. A room costing INR 8500 before taxes needs the above-limit approval. An employee who stays an extra weekend for personal sightseeing must separate those hotel nights and meals from the business claim even if the average amount across all nights would fall below the business ceiling.",
+      "score": 0.5742644667625427,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 13,
+      "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "11 Version history and changed rules",
+      "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |",
+      "score": 0.48027104139328003,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 77,
+      "passage_id": "6fec5ddbd1776050f4173efc0a4fd6ab3149c4bb7695a74af8e5bdece23ae257",
+      "source": "AVL-PROC-005_v2.0.md",
+      "document_id": "b07e520fc3a2f196668ad2a2",
+      "version": "cf4e73ab517408a1f53806acda547fa2baa92c31b8916f3e4011b6aca6ba09cb",
+      "page": 1,
+      "section": "11 Version history and changed rules",
+      "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | quotes | INR 50000 or more, on total commitment excluding separately itemized recoverable taxes. | INR 40000 or more, on total commitment excluding separately itemized recoverable taxes. | | cfo | INR 250000 or more, with inclusive thresholds. | INR 200000 or more, with inclusive thresholds. | | po | INR 25000 or more. | INR 20000 or more. | | emergency | Within 2 working day(s); this is retrospective exception documentation. | Within 1 working day(s); this is retrospective exception documentation. |",
+      "score": 0.4672698974609375,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\cf4e73ab517408a1f53806acda547fa2baa92c31b8916f3e4011b6aca6ba09cb.md"
+    },
+    {
+      "position": 3,
+      "passage_id": "089dff75e96b0917e2c98a829f7cbe93f4ee1d000532db1d59bb37288ce69747",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "2 Authorization and booking windows",
+      "text": "## 2 Authorization and booking windows Domestic travel requests must normally reach the manager at least 10 calendar days before departure. International travel requests require 21 calendar days of notice and the business-unit head's written approval. The request identifies the customer or activity, dates, location, cost estimate, cost centre and why remote attendance will not meet the business need. A booking must not be made before the approval is recorded. The manager approves domestic trips within an approved budget. The business-unit head approves international travel and domestic trips outside that budget. The travel desk books economy-class flights and standard rail tickets using the approved request. Business class, premium economy and personal upgrades are not standard entitlements. An accessibility or medical accommodation is evaluated privately by People Operations and Finance before booking; a traveller should not disclose health details in a general travel ticket.",
+      "score": 0.4607061445713043,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 238,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1903,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1903
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2141,
+    "traffic_type": null
+  },
+  "payload": {
+    "question": "What are the standard domestic hotel ceiling and travel claim submission deadline?",
+    "history_for_reference_only": [],
+    "passages": [
+      {
+        "passage_id": "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "7 Claim submission and evidence",
+        "text": "## 7 Claim submission and evidence The employee must submit the complete expense claim within 21 calendar days after the business trip ends. The submission includes the approved travel request, itinerary, itemized receipts, cost-centre allocation and any exception approvals. The clock begins on the day after the last business-travel day. A draft saved in the expense portal is not a submitted claim. A personal holiday extension does not postpone the business-trip claim deadline. If a receipt is missing, the employee submits a missing-receipt declaration with the vendor, date, amount and reason. Finance may accept declarations for incidental expenses up to INR 500 per incident, with no more than two incidents per trip. The declaration route does not apply to flights or hotel stays. A bank debit alone does not replace an itemized hotel invoice. Late claims require the manager's explanation and the Financial Controller's approval; late approval is an exception, not a new standard deadline."
+      },
+      {
+        "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "3 Domestic accommodation limits",
+        "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit."
+      },
+      {
+        "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "9 Version selection and examples",
+        "text": "## 9 Version selection and examples The trip start date selects this policy version for the entire approved trip, including a trip ending after a later policy takes effect. The hotel ceiling, meal ceiling and claim deadline remain those attached to that trip version. A booking made before a new version's effective date does not by itself lock the old rules if the trip starts after the new effective date. Finance may record a specific nonrefundable-booking exception; it must identify the trip and the affected line item. A domestic room costing INR 7500 before separately itemized government taxes meets the standard room ceiling, subject to the other eligibility and evidence requirements. A room costing INR 8500 before taxes needs the above-limit approval. An employee who stays an extra weekend for personal sightseeing must separate those hotel nights and meals from the business claim even if the average amount across all nights would fall below the business ceiling."
+      },
+      {
+        "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "11 Version history and changed rules",
+        "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |"
+      },
+      {
+        "passage_id": "6fec5ddbd1776050f4173efc0a4fd6ab3149c4bb7695a74af8e5bdece23ae257",
+        "source": "AVL-PROC-005_v2.0.md",
+        "page": 1,
+        "section": "11 Version history and changed rules",
+        "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | quotes | INR 50000 or more, on total commitment excluding separately itemized recoverable taxes. | INR 40000 or more, on total commitment excluding separately itemized recoverable taxes. | | cfo | INR 250000 or more, with inclusive thresholds. | INR 200000 or more, with inclusive thresholds. | | po | INR 25000 or more. | INR 20000 or more. | | emergency | Within 2 working day(s); this is retrospective exception documentation. | Within 1 working day(s); this is retrospective exception documentation. |"
+      },
+      {
+        "passage_id": "089dff75e96b0917e2c98a829f7cbe93f4ee1d000532db1d59bb37288ce69747",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "2 Authorization and booking windows",
+        "text": "## 2 Authorization and booking windows Domestic travel requests must normally reach the manager at least 10 calendar days before departure. International travel requests require 21 calendar days of notice and the business-unit head's written approval. The request identifies the customer or activity, dates, location, cost estimate, cost centre and why remote attendance will not meet the business need. A booking must not be made before the approval is recorded. The manager approves domestic trips within an approved budget. The business-unit head approves international travel and domestic trips outside that budget. The travel desk books economy-class flights and standard rail tickets using the approved request. Business class, premium economy and personal upgrades are not standard entitlements. An accessibility or medical accommodation is evaluated privately by People Operations and Finance before booking; a traveller should not disclose health details in a general travel ticket."
+      }
+    ]
+  },
+  "model_version": "gemini-3.5-flash-lite",
+  "status": "answered",
+  "statements": [
+    {
+      "text": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+      "passage_ids": [
+        "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612"
+      ]
+    },
+    {
+      "text": "The employee must submit the complete expense claim within 21 calendar days after the business trip ends.",
+      "passage_ids": [
+        "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "number": 1,
+      "position": 4,
+      "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "3 Domestic accommodation limits",
+      "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+      "score": 0.6346850395202637,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "number": 2,
+      "position": 8,
+      "passage_id": "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "7 Claim submission and evidence",
+      "text": "## 7 Claim submission and evidence The employee must submit the complete expense claim within 21 calendar days after the business trip ends. The submission includes the approved travel request, itinerary, itemized receipts, cost-centre allocation and any exception approvals. The clock begins on the day after the last business-travel day. A draft saved in the expense portal is not a submitted claim. A personal holiday extension does not postpone the business-trip claim deadline. If a receipt is missing, the employee submits a missing-receipt declaration with the vendor, date, amount and reason. Finance may accept declarations for incidental expenses up to INR 500 per incident, with no more than two incidents per trip. The declaration route does not apply to flights or hotel stays. A bank debit alone does not replace an itemized hotel invoice. Late claims require the manager's explanation and the Financial Controller's approval; late approval is an exception, not a new standard deadline.",
+      "score": 0.643531084060669,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    }
+  ],
+  "answer": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. [1]\n\nThe employee must submit the complete expense claim within 21 calendar days after the business trip ends. [2]",
+  "generation_seconds": 6.289384900010191,
+  "total_seconds": 6.721980700036511,
+  "claim_verification": {
+    "stage": "claim_verification",
+    "timestamp": "2026-10-30T05:23:10.451662+00:00",
+    "draft_request_id": "47328e2eb9b545fb9cb75cf46357cfce",
+    "generation": "1c59ce613c304b98ac3a331c199d77c7",
+    "draft_answer": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. [1]\n\nThe employee must submit the complete expense claim within 21 calendar days after the business trip ends. [2]",
+    "automatic_correction": false,
+    "claim_retrieval_k": 6,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "statement_index": 0,
+        "source_span": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+        "claim": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+        "draft_passage_ids": [
+          "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612"
+        ],
+        "processing_status": "classified",
+        "label": "insufficient_evidence",
+        "retrieval_generation": "1c59ce613c304b98ac3a331c199d77c7",
+        "candidates": [
+          {
+            "position": 4,
+            "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "3 Domestic accommodation limits",
+            "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+            "score": 0.7731415629386902,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 10,
+            "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "9 Version selection and examples",
+            "text": "## 9 Version selection and examples The trip start date selects this policy version for the entire approved trip, including a trip ending after a later policy takes effect. The hotel ceiling, meal ceiling and claim deadline remain those attached to that trip version. A booking made before a new version's effective date does not by itself lock the old rules if the trip starts after the new effective date. Finance may record a specific nonrefundable-booking exception; it must identify the trip and the affected line item. A domestic room costing INR 7500 before separately itemized government taxes meets the standard room ceiling, subject to the other eligibility and evidence requirements. A room costing INR 8500 before taxes needs the above-limit approval. An employee who stays an extra weekend for personal sightseeing must separate those hotel nights and meals from the business claim even if the average amount across all nights would fall below the business ceiling.",
+            "score": 0.6148496270179749,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 5,
+            "passage_id": "54ffe0f6ecd72ca8ffa1971a4e566fd56c040f7b71eefe88c8182614f441cd7e",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "4 Meals and incidental spending",
+            "text": "## 4 Meals and incidental spending The reimbursable domestic meal ceiling is INR 1500 per traveller per complete business-travel day, including taxes and service charges. This is an actual-expense ceiling rather than a flat daily allowance. Itemized receipts are required. A half travel day of less than twelve hours has half the daily meal ceiling. Alcohol, tobacco, personal groceries for nontravellers and entertainment unrelated to the approved activity are not reimbursable. When a hotel or event provides a meal at no additional personal charge, the employee cannot claim a second meal for the same meal period merely because the daily ceiling remains unused. A customer meal must identify attendees and the business purpose and requires the manager's approval; it is recorded in the customer-entertainment category and cannot also be claimed as an individual meal. Reasonable drinking water during travel may be included in the meal claim. Unused daily meal capacity cannot be transferred to another day or another traveller.",
+            "score": 0.5689982175827026,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 2,
+            "passage_id": "b4c6705f62bd0e1b6863e19811b848084f4573202eda7085fcbab32c13595b57",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "1 Purpose and covered travel",
+            "text": "## 1 Purpose and covered travel This policy governs company-approved business travel and the reimbursement of reasonable business-trip expenses. It covers employees travelling from an assigned Indian work location to a customer site, another AsterVale office, a training venue or an approved conference. It applies to business travel by regular employees and to other travellers only when their engagement names this policy. Commuting between home and the employee's normal office is not a business trip. All amounts in this document are in Indian rupees unless an amount is explicitly labelled otherwise. The stated domestic hotel and meal ceilings are company rules for the fictional corpus, not published tax allowances. Employees should choose safe, practical options within the ceilings. An amount below a ceiling is not automatically reimbursable: there must still be a business purpose, valid evidence and the required approval.",
+            "score": 0.5188702344894409,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 13,
+            "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "11 Version history and changed rules",
+            "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |",
+            "score": 0.5019254088401794,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 51,
+            "passage_id": "59abce48545b6b0253a9eb98866a393b7bc7e3d7a7a8c00331e24dbde9c83abc",
+            "source": "AVL-LD-006_v2.0.md",
+            "document_id": "c84be2db38dec04c5643ec7c",
+            "version": "ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013",
+            "page": 1,
+            "section": "2 Annual budget and eligible costs",
+            "text": "## 2 Annual budget and eligible costs A full-time eligible employee may receive up to INR 30000 of approved individual learning expenditure in a calendar year. This is an approval ceiling, not a cash allowance. Eligible costs are course tuition, one approved certification examination attempt, required course materials and a necessary examination-proctoring fee. The ceiling includes nonrecoverable taxes and mandatory provider charges. People Operations records each approval against the employee and the calendar year of the approved activity start date. Unused individual budget does not carry forward and cannot be transferred to another employee. A course spanning two years is charged in full to its approved start year rather than divided to evade the limit. Travel, accommodation and meals for an approved learning event use the Business Travel and Expense Policy and are not counted as tuition under this individual ceiling. A single invoice containing tuition and travel must be itemized before the correct approvals are applied.",
+            "score": 0.44632232189178467,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013.md"
+          }
+        ],
+        "selected_evidence": [
+          {
+            "id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+            "title": "3 Domestic accommodation limits",
+            "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+            "source": "AVL-FIN-002_v2.0.md",
+            "page": 1,
+            "section": "3 Domestic accommodation limits",
+            "score": 0.7731415629386902,
+            "document_version_hash": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf"
+          }
+        ],
+        "excluded_evidence": [
+          {
+            "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "54ffe0f6ecd72ca8ffa1971a4e566fd56c040f7b71eefe88c8182614f441cd7e",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "b4c6705f62bd0e1b6863e19811b848084f4573202eda7085fcbab32c13595b57",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "59abce48545b6b0253a9eb98866a393b7bc7e3d7a7a8c00331e24dbde9c83abc",
+            "reason": "outside_primary_source_section"
+          }
+        ],
+        "probabilities": {
+          "contradicted": 0.07894556413618317,
+          "supported": 0.04096180499965176,
+          "insufficient_evidence": 0.8800926308641651
+        },
+        "confidence": 0.8800926308641651,
+        "token_count": 200,
+        "temperature": 1.3713400079466884,
+        "scope": "classification_against_supplied_evidence",
+        "elapsed_seconds": 0.9602679000236094
+      },
+      {
+        "claim_id": "C2",
+        "statement_index": 1,
+        "source_span": "The employee must submit the complete expense claim within 21 calendar days after the business trip ends.",
+        "claim": "The employee must submit the complete expense claim within 21 calendar days after the business trip ends.",
+        "draft_passage_ids": [
+          "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db"
+        ],
+        "processing_status": "classified",
+        "label": "insufficient_evidence",
+        "retrieval_generation": "1c59ce613c304b98ac3a331c199d77c7",
+        "candidates": [
+          {
+            "position": 8,
+            "passage_id": "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "7 Claim submission and evidence",
+            "text": "## 7 Claim submission and evidence The employee must submit the complete expense claim within 21 calendar days after the business trip ends. The submission includes the approved travel request, itinerary, itemized receipts, cost-centre allocation and any exception approvals. The clock begins on the day after the last business-travel day. A draft saved in the expense portal is not a submitted claim. A personal holiday extension does not postpone the business-trip claim deadline. If a receipt is missing, the employee submits a missing-receipt declaration with the vendor, date, amount and reason. Finance may accept declarations for incidental expenses up to INR 500 per incident, with no more than two incidents per trip. The declaration route does not apply to flights or hotel stays. A bank debit alone does not replace an itemized hotel invoice. Late claims require the manager's explanation and the Financial Controller's approval; late approval is an exception, not a new standard deadline.",
+            "score": 0.7934861779212952,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 56,
+            "passage_id": "de1b62c13df277c079174d4d54e6b9d078af9db4073c913dddc577b0287940f8",
+            "source": "AVL-LD-006_v2.0.md",
+            "document_id": "c84be2db38dec04c5643ec7c",
+            "version": "ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013",
+            "page": 1,
+            "section": "7 Reimbursement evidence and completion",
+            "text": "## 7 Reimbursement evidence and completion Where personal payment was specifically approved, the employee submits the paid invoice, proof of payment, funding approval and attendance or completion evidence within 30 calendar days after the activity ends. The standard learning reimbursement deadline is separate from the deadline for a business-travel claim. A personal card statement without an itemized provider invoice is insufficient as the only evidence of eligible cost. Finance checks duplicate reimbursement and any provider refund before payment. Within 15 working days after completion, the employee provides a short learning record stating what was learned, whether the intended outcome was achieved and how the result will be applied or shared. A certificate is helpful evidence but is not required when the approved activity does not issue one. Sensitive customer information must not be included in a public course submission or shared with an external class to demonstrate workplace application.",
+            "score": 0.5315501689910889,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013.md"
+          },
+          {
+            "position": 13,
+            "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "11 Version history and changed rules",
+            "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |",
+            "score": 0.5105105638504028,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 6,
+            "passage_id": "007ca7b77a9bb5d68727d909b940927560a1905808bee9a6f08065d752e3b13e",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "5 Local transport and personal journeys",
+            "text": "## 5 Local transport and personal journeys Airport transfers, station transfers and travel between approved business locations may be reimbursed against receipts. App-based cab receipts must identify date, route and amount. Employees should use the company's approved booking channel where available. Premium vehicle categories require a documented safety, accessibility or equipment reason. Traffic delays do not by themselves justify changing an already approved trip into a personal vehicle allowance. Ordinary home-to-office commuting, sightseeing, family-member fares, traffic penalties and personal vehicle repairs are excluded. When a business trip includes personal days, the employee obtains a comparison fare for the business-only itinerary and pays the incremental cost of the personal extension. The employee records which hotel nights and meals belong to the business portion. The company does not reimburse a personal day simply because it falls between two calendar travel dates.",
+            "score": 0.501814067363739,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          },
+          {
+            "position": 26,
+            "passage_id": "5953a725860154d1c5e7a4fc8ac5e94310567fbc7d01f0d51158802a0d621b31",
+            "source": "AVL-HR-001_v2.0.md",
+            "document_id": "6c8a0c8f5e66e2d4b41eb907",
+            "version": "904b15868f12d3fd6f6d19c5462b8015eb05d64eda5d2cf47542862e8350bb6f",
+            "page": 1,
+            "section": "9 Worked examples and transition decisions",
+            "text": "## 9 Worked examples and transition decisions A full-time employee employed throughout the applicable leave year receives 24 annual leave days before any carry-forward. An employee who has six available days and requests three ordinary working days consumes three days when the request is approved. A public holiday between those dates is excluded from the charge if it is a nonworking day for that employee's assigned location. An employee requesting four working days with only two calendar days of notice does not meet the ordinary 10-day notice rule. The manager can consider a documented emergency exception but cannot describe the short-notice request as compliant with the standard rule. A request spanning December and January is split into leave dates by year; the prior year's balance retains its own carry-forward conditions. The effective date of a later policy alone does not erase a source-year expiry condition.",
+            "score": 0.5015504360198975,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\904b15868f12d3fd6f6d19c5462b8015eb05d64eda5d2cf47542862e8350bb6f.md"
+          },
+          {
+            "position": 9,
+            "passage_id": "beb994e22a82221ec7f5535397f32fc5c55bf60195338cbec5dc5db120415395",
+            "source": "AVL-FIN-002_v2.0.md",
+            "document_id": "f47427977a0f6fcb718c983a",
+            "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+            "page": 1,
+            "section": "8 Review payment and disputes",
+            "text": "## 8 Review payment and disputes The manager checks business purpose and attendance, while Finance checks supporting evidence, limits, duplicate claims and advance reconciliation. The claimant cannot approve their own expense or act as the final approver for a directly dependent claimant. Finance may return a claim with specific questions. The employee should respond within five working days, and the review clock pauses while required evidence is missing. Finance targets payment within ten working days after accepting a complete claim. This is a processing target, not permission to omit approval. A rejected line must carry a reason so the employee can challenge a factual mistake. Disputes go first to the Financial Controller and then to the business-unit head for unresolved business-purpose questions. The audit history retains the submitted amount, accepted amount and each reason for adjustment.",
+            "score": 0.4805401563644409,
+            "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+          }
+        ],
+        "selected_evidence": [
+          {
+            "id": "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db",
+            "title": "7 Claim submission and evidence",
+            "text": "## 7 Claim submission and evidence The employee must submit the complete expense claim within 21 calendar days after the business trip ends. The submission includes the approved travel request, itinerary, itemized receipts, cost-centre allocation and any exception approvals. The clock begins on the day after the last business-travel day. A draft saved in the expense portal is not a submitted claim. A personal holiday extension does not postpone the business-trip claim deadline. If a receipt is missing, the employee submits a missing-receipt declaration with the vendor, date, amount and reason. Finance may accept declarations for incidental expenses up to INR 500 per incident, with no more than two incidents per trip. The declaration route does not apply to flights or hotel stays. A bank debit alone does not replace an itemized hotel invoice. Late claims require the manager's explanation and the Financial Controller's approval; late approval is an exception, not a new standard deadline.",
+            "source": "AVL-FIN-002_v2.0.md",
+            "page": 1,
+            "section": "7 Claim submission and evidence",
+            "score": 0.7934861779212952,
+            "document_version_hash": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf"
+          }
+        ],
+        "excluded_evidence": [
+          {
+            "passage_id": "de1b62c13df277c079174d4d54e6b9d078af9db4073c913dddc577b0287940f8",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "007ca7b77a9bb5d68727d909b940927560a1905808bee9a6f08065d752e3b13e",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "5953a725860154d1c5e7a4fc8ac5e94310567fbc7d01f0d51158802a0d621b31",
+            "reason": "outside_primary_source_section"
+          },
+          {
+            "passage_id": "beb994e22a82221ec7f5535397f32fc5c55bf60195338cbec5dc5db120415395",
+            "reason": "outside_primary_source_section"
+          }
+        ],
+        "probabilities": {
+          "contradicted": 0.04136564876622475,
+          "supported": 0.02157992036892299,
+          "insufficient_evidence": 0.9370544308648522
+        },
+        "confidence": 0.9370544308648522,
+        "token_count": 214,
+        "temperature": 1.3713400079466884,
+        "scope": "classification_against_supplied_evidence",
+        "elapsed_seconds": 0.73435599997174
+      }
+    ],
+    "evidence_selection": "top_ranked_source_section_whole_passages_v1",
+    "extraction_config": {
+      "prompt_version": "atomic-claims-v1",
+      "requested_model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "max_output_tokens": 4096
+    },
+    "verifier": {
+      "temperature": 1.3713400079466884,
+      "model_sha256": {
+        "added_tokens.json": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f",
+        "config.json": "d0253e714a908f6b78e0d3d856d54f2cc7dd79186dc49d8ce64339ae01ed09bf",
+        "model.safetensors": "f28162a3eb4d22c5a73e7b8c655a684516c8fdc991cb8588e916d8729d7cb42b",
+        "special_tokens_map.json": "b2f1b2f15f29a6b6d9d6ea4eca1675d2c231a71477f151d48f79cc83a625ba21",
+        "spm.model": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+        "tokenizer_config.json": "f88a516b0d225e564f8689068875d273684c6955d5f4869160a191c396745e5e",
+        "training_args.bin": "aecb98daa283a7878ae75269edf9a9516980c86e155b2fb010549df499ac99ce"
+      },
+      "max_pair_tokens": 512
+    },
+    "scope": "model_classification_against_selected_evidence; no global truth guarantee",
+    "extraction": {
+      "prompt_version": "atomic-claims-v1",
+      "requested_model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 311,
+        "candidates_tokens_details": null,
+        "prompt_token_count": 354,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 354
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 665,
+        "traffic_type": null
+      },
+      "input_statements": [
+        {
+          "text": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+          "passage_ids": [
+            "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612"
+          ]
+        },
+        {
+          "text": "The employee must submit the complete expense claim within 21 calendar days after the business trip ends.",
+          "passage_ids": [
+            "79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db"
+          ]
+        }
+      ],
+      "raw_response": "{\n  \"claims\": [\n    {\n      \"statement_index\": 0,\n      \"source_span\": \"The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.\",\n      \"claim\": \"The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.\",\n      \"passage_ids\": [\n        \"d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612\"\n      ]\n    },\n    {\n      \"statement_index\": 1,\n      \"source_span\": \"The employee must submit the complete expense claim within 21 calendar days after the business trip ends.\",\n      \"claim\": \"The employee must submit the complete expense claim within 21 calendar days after the business trip ends.\",\n      \"passage_ids\": [\n        \"79817cbe9eb6e04fb90f52591b4105f0c9b95a021799a13d452f0641169f87db\"\n      ]\n    }\n  ]\n}"
+    },
+    "status": "completed",
+    "counts": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficient_evidence": 2,
+      "processing_failures": 0
+    },
+    "elapsed_seconds": 6.231269699987024
+  }
+}

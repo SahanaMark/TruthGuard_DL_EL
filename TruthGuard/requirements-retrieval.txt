@@ -1,0 +1,5 @@
+-r requirements-local.txt
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+pypdf==6.21.4
+filelock==4.2.4

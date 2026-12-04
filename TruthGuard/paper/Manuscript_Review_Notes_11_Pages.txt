@@ -1,0 +1,88 @@
+TruthGuard manuscript review — 30 November 2026
+
+Delivered manuscript
+TruthGuard_IEEE_Access_Manuscript_11_Pages.docx
+Matching Word-exported PDF: TruthGuard_IEEE_Access_Manuscript_11_Pages.pdf
+
+The expanded draft contains 11 rendered pages, eight figures (including two genuine
+application screenshots), 16 equations, five quantitative tables, and 28 references.
+Six references are IEEE journal articles. Author fields remain exactly as in the
+previous template-based draft. Model names and experimental roles remain explicit.
+
+What was strengthened
+The methods now describe immutable index publication, chunking, applicability
+resolution, request lifecycle, independent claim retrieval, bounded correction,
+replacement verification, and deterministic final assembly. The architecture
+distinguishes local processing from hosted Gemini operations. A derived verifier
+work bound accompanies the hosted-request bound; neither is a measured latency.
+Screenshots show actual saved application state, not generated interface mockups.
+
+Results integrity
+Reported results remain those recomputed from saved per-case predictions. No
+accuracies, sample counts, confidence intervals, or benchmark claims were invented
+to improve apparent performance. The three comparison models remain NLI-Small
+(pretrained reference), FEVER-Small (project fine-tuned active verifier), and
+VitaminC-Base (separately trained comparison model). Retrieved-evidence accuracy
+is 29.63%, 40.74%, and 59.26%, respectively. These are synthetic development views,
+not an independent policy test set. Implementation screenshots are illustrations,
+not additional benchmark observations.
+
+Reference review
+All 28 cited works were checked for existence and bibliographic identity using
+publisher/proceedings pages, author-hosted versions or repositories, and
+bibliographic metadata where publisher access was blocked. IEEE Xplore sometimes
+returned a JavaScript/robot challenge; this was not bypassed. The accompanying
+Reference_Verification_11_Pages.tsv provides persistent source links and alternate
+primary links. This review does not claim every full paper was read or provide a
+comprehensive retraction-database certificate. CRAG is identified as an arXiv
+preprint in the bibliography.
+
+The six IEEE articles are:
+1. Woesle et al., IEEE Access, 2025. DOI: 10.1109/ACCESS.2025.3601206
+2. Hu et al., IEEE TKDE, 2024. DOI: 10.1109/TKDE.2023.3310002
+3. Bodaghi et al., IEEE TCSS, 2024. DOI: 10.1109/TCSS.2023.3289031
+4. Johnson et al., IEEE TBD, 2021. DOI: 10.1109/TBDATA.2019.2921572
+5. Malkov and Yashunin, IEEE TPAMI, 2020. DOI: 10.1109/TPAMI.2018.2889473
+6. Tikka et al., IEEE Access, 2026. DOI: 10.1109/ACCESS.2026.3659997
+
+Originality and AI-assisted writing review
+Project-specific methodology and implementation prose were written from the
+retained code and artifacts, and related work is attributed through citations.
+A normalized exact nine-word phrase check compared abstract and prose against
+six sampled primary source pages (mainly abstracts): RARR, FActScore, ALCE, the
+knowledge-enhanced PLM survey, RAG, and Self-RAG. It found no matching phrases.
+Bibliography and equations were excluded. This narrow check does not establish
+zero plagiarism or a whole-manuscript similarity percentage. No paid similarity
+service or AI-content detector was used, and no external detector score is claimed.
+The manuscript was not uploaded to a third-party detector. A formal similarity
+review and human assessment of any matches are still needed before submission.
+
+The working manuscript retains the requested omission of an AI acknowledgment.
+However, IEEE Access's current submission guidelines require disclosure of
+AI-generated content in the acknowledgments, identifying the system and relevant
+sections. That requirement must be addressed before submission; the draft cannot
+be certified as entirely human-written or AI-free.
+https://ieeeaccess.ieee.org/authors/submission-guidelines/
+
+Publication readiness
+Acceptance cannot be guaranteed by editing, page count, or reference count.
+The strongest next research validation is an independently annotated policy test
+set plus controlled end-to-end evaluation of release and correction behavior.
+Author details/biographies and publication/DOI placeholders require the authors'
+actual information before submission. The explicit concluding limitations remain
+brief. Essential experimental scope and denominators are retained in the methods.
+IEEE Access does not specify an 11-page minimum; its current guidelines recommend
+keeping papers under 20 pages. Eleven pages here follows the requested length.
+https://ieeeaccess.ieee.org/authors/submission-guidelines/
+https://ieeeaccess.ieee.org/authors/preparing-your-article/
+
+Layout and preservation
+The original Downloads template was no longer present when this revision was
+built. The existing verified template-based manuscript was therefore used as the
+layout source. Its styles, numbering, theme, author XML, and other preserved parts
+remain unchanged. All rendered pages were visually reviewed; automated checks
+confirm valid image relationships, consecutive citations, all 16 equation labels,
+and no out-of-page text. Full-width implementation figures and balanced terminal
+columns use additional sections with the existing template geometry.
+
+Latest revision: TruthGuard_IEEE_Access_Manuscript_Integrated.docx supersedes the prior 11-page layout. Website explanations and inline interface details now appear on pages 5–6 before experimental design and results. The isolated implementation-images page has been removed. Figure numbering is updated, measured tables are unchanged, author fields are preserved, and the final manuscript remains 11 pages.

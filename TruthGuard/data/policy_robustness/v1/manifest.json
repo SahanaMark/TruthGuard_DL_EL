@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "purpose": "small_synthetic_robustness_development_experiment",
+  "candidate_sha256": "6d59836436621a3b65aa76ecb9fba2efea12eb188ac898e8418e5a44207a422f",
+  "sources": [
+    {
+      "source_group": "SYN-ROOM-101",
+      "split": "train",
+      "path": "sources/SYN-ROOM-101.md",
+      "sha256": "2c069f8a06113ad0fc9a30ed7cd96bddc9894f8fc81ab58b2132197f170d6def",
+      "title": "Shared meeting rooms",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    },
+    {
+      "source_group": "SYN-VISIT-102",
+      "split": "train",
+      "path": "sources/SYN-VISIT-102.md",
+      "sha256": "1c69848935e7e8bf897cde62a4bcd01450bfc5503f7e3f14f76c6a78632983b2",
+      "title": "Visitor reception",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    },
+    {
+      "source_group": "SYN-CHANGE-103",
+      "split": "train",
+      "path": "sources/SYN-CHANGE-103.md",
+      "sha256": "2e21c446a18568e470448be022adc66dc759c2ad3d016766db4d07cfaccbfad6",
+      "title": "Scheduled software changes",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    },
+    {
+      "source_group": "SYN-LAB-104",
+      "split": "train",
+      "path": "sources/SYN-LAB-104.md",
+      "sha256": "2aa116939de41c18e5c234ecfcec313b22b0bbf8c3111636e4b696344df4a287",
+      "title": "Laboratory sample handling",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    },
+    {
+      "source_group": "SYN-VEHICLE-105",
+      "split": "validation",
+      "path": "sources/SYN-VEHICLE-105.md",
+      "sha256": "f3a81858b688d2c4c8457680361268b3fbccb8a9b7568c542b2aaa3699395bc2",
+      "title": "Shared vehicle bookings",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    },
+    {
+      "source_group": "SYN-KEY-106",
+      "split": "validation",
+      "path": "sources/SYN-KEY-106.md",
+      "sha256": "7a21cac28c9712c618dd90d512cd150264471e4fabc0c11c4fcde8c9edd807f4",
+      "title": "Facilities key management",
+      "provenance": "agent_authored_synthetic; not an independent external source"
+    }
+  ],
+  "audit": {
+    "cases": 72,
+    "variants": 288,
+    "source_splits": {
+      "SYN-KEY-106": "validation",
+      "SYN-CHANGE-103": "train",
+      "SYN-LAB-104": "train",
+      "SYN-VEHICLE-105": "validation",
+      "SYN-ROOM-101": "train",
+      "SYN-VISIT-102": "train"
+    },
+    "case_counts": {
+      "validation": 24,
+      "train": 48
+    },
+    "diagnostic_claims_checked": 190
+  },
+  "draft_labels": {
+    "supported": 24,
+    "contradicted": 24,
+    "insufficient_evidence": 24
+  },
+  "human_reviews_recorded": 0,
+  "training_ready": false,
+  "final_test_present": false,
+  "source_groups_assigned_before_model_inference": true,
+  "no_candidate_model_predictions_generated": true,
+  "diagnostic_sets_reserved_for_development_not_training": true,
+  "diagnostic_file_sha256": {
+    "data\\evidence_window_dev\\v1\\cases.jsonl": "4d9400659936811727f39db335e8fc20cba30542491a05e60bb23d6e7bf8eadd",
+    "reports\\policy_verifier_diagnostics_20261030\\cases.jsonl": "8c36fec6f248f8b152418c87fe8ca98bff815f6a5c7999054e1c6610e7a4ce56"
+  }
+}

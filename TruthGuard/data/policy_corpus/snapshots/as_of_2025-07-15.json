@@ -1,0 +1,55 @@
+{
+  "as_of": "2025-07-15",
+  "synthetic": true,
+  "documents": [
+    {
+      "policy_id": "AVL-FIN-002",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-FIN-002/AVL-FIN-002_v1.0.md",
+      "sha256": "55e50c3ac1a8c040f67501fb9f00a40b3c171f8d1ff27f11c320904ba4aaac18"
+    },
+    {
+      "policy_id": "AVL-HR-001",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-HR-001/AVL-HR-001_v1.0.md",
+      "sha256": "e49874a5e1c0a8ba10ab2d4004361b1ac381f4692459c0283361e59f053d4ddb"
+    },
+    {
+      "policy_id": "AVL-HR-003",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-HR-003/AVL-HR-003_v1.0.md",
+      "sha256": "431c05886450b433e6afda6f2ab72c40a4303d4450ea034d20edb23e3eda01dc"
+    },
+    {
+      "policy_id": "AVL-LD-006",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-LD-006/AVL-LD-006_v1.0.md",
+      "sha256": "a6f0130f6c2a7e6184250a2eb1954baf60ead69906d4fad81e94b9788884a281"
+    },
+    {
+      "policy_id": "AVL-PROC-005",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-PROC-005/AVL-PROC-005_v1.0.md",
+      "sha256": "b9844887ea98bf1b3d1fc80e4642051016a429d6fbf963754d80dba08fa21595"
+    },
+    {
+      "policy_id": "AVL-SEC-004",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "path": "versions/AVL-SEC-004/AVL-SEC-004_v1.0.md",
+      "sha256": "88c38fc0f2bbf881d833b80759ea56753e4d16d2ca6ffdf93596622ef0a01011"
+    }
+  ],
+  "note": "Ordinary effective-date selection only; transaction-specific historical evidence may also be required."
+}

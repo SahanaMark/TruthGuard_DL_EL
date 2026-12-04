@@ -1,0 +1,181 @@
+{
+  "request_id": "c48dee9c0f6146768e9b54d7a73629a1",
+  "timestamp": "2026-10-29T07:27:13.995953+00:00",
+  "baseline": "ordinary_rag_unverified",
+  "prompt_version": "cited-rag-v1",
+  "generation": "1c59ce613c304b98ac3a331c199d77c7",
+  "question": "What is the standard domestic hotel ceiling per room per night, and does it include government taxes?",
+  "search_query": "What is the standard domestic hotel ceiling per room per night, and does it include government taxes?",
+  "retrieval_seconds": 0.26842939999187365,
+  "retrieved": [
+    {
+      "position": 4,
+      "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "3 Domestic accommodation limits",
+      "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+      "score": 0.6991405487060547,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 10,
+      "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "9 Version selection and examples",
+      "text": "## 9 Version selection and examples The trip start date selects this policy version for the entire approved trip, including a trip ending after a later policy takes effect. The hotel ceiling, meal ceiling and claim deadline remain those attached to that trip version. A booking made before a new version's effective date does not by itself lock the old rules if the trip starts after the new effective date. Finance may record a specific nonrefundable-booking exception; it must identify the trip and the affected line item. A domestic room costing INR 7500 before separately itemized government taxes meets the standard room ceiling, subject to the other eligibility and evidence requirements. A room costing INR 8500 before taxes needs the above-limit approval. An employee who stays an extra weekend for personal sightseeing must separate those hotel nights and meals from the business claim even if the average amount across all nights would fall below the business ceiling.",
+      "score": 0.5918774604797363,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 5,
+      "passage_id": "54ffe0f6ecd72ca8ffa1971a4e566fd56c040f7b71eefe88c8182614f441cd7e",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "4 Meals and incidental spending",
+      "text": "## 4 Meals and incidental spending The reimbursable domestic meal ceiling is INR 1500 per traveller per complete business-travel day, including taxes and service charges. This is an actual-expense ceiling rather than a flat daily allowance. Itemized receipts are required. A half travel day of less than twelve hours has half the daily meal ceiling. Alcohol, tobacco, personal groceries for nontravellers and entertainment unrelated to the approved activity are not reimbursable. When a hotel or event provides a meal at no additional personal charge, the employee cannot claim a second meal for the same meal period merely because the daily ceiling remains unused. A customer meal must identify attendees and the business purpose and requires the manager's approval; it is recorded in the customer-entertainment category and cannot also be claimed as an individual meal. Reasonable drinking water during travel may be included in the meal claim. Unused daily meal capacity cannot be transferred to another day or another traveller.",
+      "score": 0.4975389838218689,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 2,
+      "passage_id": "b4c6705f62bd0e1b6863e19811b848084f4573202eda7085fcbab32c13595b57",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "1 Purpose and covered travel",
+      "text": "## 1 Purpose and covered travel This policy governs company-approved business travel and the reimbursement of reasonable business-trip expenses. It covers employees travelling from an assigned Indian work location to a customer site, another AsterVale office, a training venue or an approved conference. It applies to business travel by regular employees and to other travellers only when their engagement names this policy. Commuting between home and the employee's normal office is not a business trip. All amounts in this document are in Indian rupees unless an amount is explicitly labelled otherwise. The stated domestic hotel and meal ceilings are company rules for the fictional corpus, not published tax allowances. Employees should choose safe, practical options within the ceilings. An amount below a ceiling is not automatically reimbursable: there must still be a business purpose, valid evidence and the required approval.",
+      "score": 0.48692673444747925,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 13,
+      "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "11 Version history and changed rules",
+      "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |",
+      "score": 0.4810669422149658,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    },
+    {
+      "position": 51,
+      "passage_id": "59abce48545b6b0253a9eb98866a393b7bc7e3d7a7a8c00331e24dbde9c83abc",
+      "source": "AVL-LD-006_v2.0.md",
+      "document_id": "c84be2db38dec04c5643ec7c",
+      "version": "ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013",
+      "page": 1,
+      "section": "2 Annual budget and eligible costs",
+      "text": "## 2 Annual budget and eligible costs A full-time eligible employee may receive up to INR 30000 of approved individual learning expenditure in a calendar year. This is an approval ceiling, not a cash allowance. Eligible costs are course tuition, one approved certification examination attempt, required course materials and a necessary examination-proctoring fee. The ceiling includes nonrecoverable taxes and mandatory provider charges. People Operations records each approval against the employee and the calendar year of the approved activity start date. Unused individual budget does not carry forward and cannot be transferred to another employee. A course spanning two years is charged in full to its approved start year rather than divided to evade the limit. Travel, accommodation and meals for an approved learning event use the Business Travel and Expense Policy and are not counted as tuition under this individual ceiling. A single invoice containing tuition and travel must be itemized before the correct approvals are applied.",
+      "score": 0.37030521035194397,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013.md"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 131,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1918,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1918
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2049,
+    "traffic_type": null
+  },
+  "payload": {
+    "question": "What is the standard domestic hotel ceiling per room per night, and does it include government taxes?",
+    "history_for_reference_only": [],
+    "passages": [
+      {
+        "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "3 Domestic accommodation limits",
+        "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit."
+      },
+      {
+        "passage_id": "297c773804f8b0faa6439457fcf8e378cf2f623a0dc1e413b7907c9a011a5a7f",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "9 Version selection and examples",
+        "text": "## 9 Version selection and examples The trip start date selects this policy version for the entire approved trip, including a trip ending after a later policy takes effect. The hotel ceiling, meal ceiling and claim deadline remain those attached to that trip version. A booking made before a new version's effective date does not by itself lock the old rules if the trip starts after the new effective date. Finance may record a specific nonrefundable-booking exception; it must identify the trip and the affected line item. A domestic room costing INR 7500 before separately itemized government taxes meets the standard room ceiling, subject to the other eligibility and evidence requirements. A room costing INR 8500 before taxes needs the above-limit approval. An employee who stays an extra weekend for personal sightseeing must separate those hotel nights and meals from the business claim even if the average amount across all nights would fall below the business ceiling."
+      },
+      {
+        "passage_id": "54ffe0f6ecd72ca8ffa1971a4e566fd56c040f7b71eefe88c8182614f441cd7e",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "4 Meals and incidental spending",
+        "text": "## 4 Meals and incidental spending The reimbursable domestic meal ceiling is INR 1500 per traveller per complete business-travel day, including taxes and service charges. This is an actual-expense ceiling rather than a flat daily allowance. Itemized receipts are required. A half travel day of less than twelve hours has half the daily meal ceiling. Alcohol, tobacco, personal groceries for nontravellers and entertainment unrelated to the approved activity are not reimbursable. When a hotel or event provides a meal at no additional personal charge, the employee cannot claim a second meal for the same meal period merely because the daily ceiling remains unused. A customer meal must identify attendees and the business purpose and requires the manager's approval; it is recorded in the customer-entertainment category and cannot also be claimed as an individual meal. Reasonable drinking water during travel may be included in the meal claim. Unused daily meal capacity cannot be transferred to another day or another traveller."
+      },
+      {
+        "passage_id": "b4c6705f62bd0e1b6863e19811b848084f4573202eda7085fcbab32c13595b57",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "1 Purpose and covered travel",
+        "text": "## 1 Purpose and covered travel This policy governs company-approved business travel and the reimbursement of reasonable business-trip expenses. It covers employees travelling from an assigned Indian work location to a customer site, another AsterVale office, a training venue or an approved conference. It applies to business travel by regular employees and to other travellers only when their engagement names this policy. Commuting between home and the employee's normal office is not a business trip. All amounts in this document are in Indian rupees unless an amount is explicitly labelled otherwise. The stated domestic hotel and meal ceilings are company rules for the fictional corpus, not published tax allowances. Employees should choose safe, practical options within the ceilings. An amount below a ceiling is not automatically reimbursable: there must still be a business purpose, valid evidence and the required approval."
+      },
+      {
+        "passage_id": "6f9e24e9212c5818ef5fe81558af3a95fa459f94832d1436602a17b43c6fcdac",
+        "source": "AVL-FIN-002_v2.0.md",
+        "page": 1,
+        "section": "11 Version history and changed rules",
+        "text": "## 11 Version history and changed rules | Changed rule | Previous release | This release | | --- | --- | --- | | hotel | INR 6000, excluding separately itemized government taxes; exceptions need prior approvals. | INR 7500, excluding separately itemized government taxes; exceptions need prior approvals. | | meal | INR 1200, including taxes and service charges, with receipts. | INR 1500, including taxes and service charges, with receipts. | | deadline | 30 calendar days after the business trip ends. | 21 calendar days after the business trip ends. | | advance | Up to 70 percent. | Up to 80 percent. |"
+      },
+      {
+        "passage_id": "59abce48545b6b0253a9eb98866a393b7bc7e3d7a7a8c00331e24dbde9c83abc",
+        "source": "AVL-LD-006_v2.0.md",
+        "page": 1,
+        "section": "2 Annual budget and eligible costs",
+        "text": "## 2 Annual budget and eligible costs A full-time eligible employee may receive up to INR 30000 of approved individual learning expenditure in a calendar year. This is an approval ceiling, not a cash allowance. Eligible costs are course tuition, one approved certification examination attempt, required course materials and a necessary examination-proctoring fee. The ceiling includes nonrecoverable taxes and mandatory provider charges. People Operations records each approval against the employee and the calendar year of the approved activity start date. Unused individual budget does not carry forward and cannot be transferred to another employee. A course spanning two years is charged in full to its approved start year rather than divided to evade the limit. Travel, accommodation and meals for an approved learning event use the Business Travel and Expense Policy and are not counted as tuition under this individual ceiling. A single invoice containing tuition and travel must be itemized before the correct approvals are applied."
+      }
+    ]
+  },
+  "model_version": "gemini-3.5-flash-lite",
+  "status": "answered",
+  "statements": [
+    {
+      "text": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+      "passage_ids": [
+        "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "number": 1,
+      "position": 4,
+      "passage_id": "d0542b396e63ad4d891d9bc64184c4f1642fa0ffeb71f7c01d91b486351e3612",
+      "source": "AVL-FIN-002_v2.0.md",
+      "document_id": "f47427977a0f6fcb718c983a",
+      "version": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "page": 1,
+      "section": "3 Domestic accommodation limits",
+      "text": "## 3 Domestic accommodation limits The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. The ceiling covers the room charge and mandatory property fees. Optional minibar, entertainment and personal guest charges are excluded. A hotel invoice must show the traveller, stay dates, property and the separate tax amounts. Sharing a room is not mandatory. A hotel above the ceiling requires written approval from both the business-unit head and Finance before booking, supported by a reason such as venue availability, a safety concern or a required customer location. A verbal promise from a project lead is insufficient. If a last-minute disruption makes prior approval impossible, the employee should choose a reasonable safe option, notify the travel desk promptly and attach evidence of the disruption. The exception is reviewed after the event and is not a permanent personal increase in the nightly limit.",
+      "score": 0.6991405487060547,
+      "original_path": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\company_policy_kb\\generations\\1c59ce613c304b98ac3a331c199d77c7\\originals\\b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf.md"
+    }
+  ],
+  "answer": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes. [1]",
+  "generation_seconds": 6.690738800039981,
+  "total_seconds": 6.959210300003178
+}

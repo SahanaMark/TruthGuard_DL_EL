@@ -1,0 +1,64 @@
+{
+  "device": "cpu",
+  "elapsed_seconds_including_load": 22.46699600003194,
+  "results": [
+    {
+      "claim": "The workshop took place in June.",
+      "label": "supported",
+      "confidence": 0.9329032197150702,
+      "probabilities": {
+        "contradicted": 0.007546822012118722,
+        "supported": 0.9329032197150702,
+        "insufficient_evidence": 0.05954995827281115
+      },
+      "temperature": 1.3713400079466884,
+      "token_count": 23,
+      "evidence": [
+        {
+          "title": "Workshop notes",
+          "text": "The workshop took place on June 12, 2024."
+        }
+      ],
+      "scope": "classification_against_supplied_evidence"
+    },
+    {
+      "claim": "The workshop took place in December.",
+      "label": "contradicted",
+      "confidence": 0.954453557605157,
+      "probabilities": {
+        "contradicted": 0.954453557605157,
+        "supported": 0.023995812623121098,
+        "insufficient_evidence": 0.021550629771721955
+      },
+      "temperature": 1.3713400079466884,
+      "token_count": 23,
+      "evidence": [
+        {
+          "title": "Workshop notes",
+          "text": "The workshop took place on June 12, 2024."
+        }
+      ],
+      "scope": "classification_against_supplied_evidence"
+    },
+    {
+      "claim": "Forty people attended the workshop.",
+      "label": "insufficient_evidence",
+      "confidence": 0.9959414897572744,
+      "probabilities": {
+        "contradicted": 0.0023899672672498557,
+        "supported": 0.0016685429754757701,
+        "insufficient_evidence": 0.9959414897572744
+      },
+      "temperature": 1.3713400079466884,
+      "token_count": 22,
+      "evidence": [
+        {
+          "title": "Workshop notes",
+          "text": "The workshop took place on June 12, 2024."
+        }
+      ],
+      "scope": "classification_against_supplied_evidence"
+    }
+  ],
+  "note": "Demo results are not an accuracy benchmark."
+}

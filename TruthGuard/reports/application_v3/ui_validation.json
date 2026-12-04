@@ -1,0 +1,27 @@
+{
+  "scope": "UI, provenance, and history checks; not model accuracy evaluation",
+  "python_tests": 147,
+  "console_checks": "passed",
+  "browser_checks": [
+    "Saved 31-operation run grouped into seven stages",
+    "Verification probability bars",
+    "Answer and evidence tab",
+    "Explicit source-reference arrow and evidence excerpt",
+    "Policy version selection and recorded rule changes",
+    "Page horizontal overflow contained in graph canvas"
+  ],
+  "observed_layout": {
+    "viewport_width": 654,
+    "page_width": 654,
+    "viewport_height": 533,
+    "console_height": 505,
+    "operation_pane_height": 216,
+    "visible_operation_details": 1
+  },
+  "policy_graph": {
+    "families": 6,
+    "releases": 18,
+    "explicit_references": 2
+  },
+  "models_changed": false
+}

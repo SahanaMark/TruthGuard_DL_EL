@@ -1,0 +1,36 @@
+TruthGuard manuscript preparation notes
+29 November 2026
+
+The manuscript uses the supplied IEEE Access template. Author names, affiliations and correspondence fields are unchanged. Publication date, DOI and volume remain template placeholders for journal processing. No author-contribution or AI acknowledgment section was inserted into the working manuscript.
+
+The manuscript contains 27 references, including five IEEE journal articles, six original technical figures, five results/design tables and 16 equations. Quantitative findings are recomputed from saved per-case project predictions. They are not invented or adjusted to appear stronger. The correct claim-first input orientation is used for the VitaminC base model. The fine-tuned small model uses its original evidence-first orientation.
+
+Submission readiness
+
+This is a technically developed working manuscript, not a claim that the study is ready for acceptance. Current evidence supports an implementation and diagnostic study. Independent policy-domain validation and a controlled end-to-end correction evaluation remain necessary for stronger publication claims. No acceptance probability can be justified from the available evidence.
+
+Highest priority work before submitting
+
+1. Obtain an independently authored and independently annotated policy holdout. Split by policy family or organization before annotation and development; preserve related releases in the same split. Use at least two blinded annotators, report agreement, and adjudicate disagreements. Judge both claim truth relative to evidence and whether selected evidence is sufficient.
+2. Restore original FEVER-derived dataset exports and the base-model training manifest. Verify source splits, overlap, preprocessing, label mappings, checkpoint identity and pair orientation. Evaluate all models on the same authentic test records. Keep the present inspected synthetic sets as development diagnostics.
+3. Use a distinct policy calibration set for temperatures and a preregistered threshold-selection rule. Report calibration metrics and risk/coverage on untouched test cases. Zero released claims must retain undefined precision, not be reported as perfect accuracy.
+4. Run a matched full-system study of cited RAG, verification-only RAG, retry-only control and bounded correction. Hold the generator, questions and retrieval setup fixed. Measure factual precision, completeness or claim recall, harmful revisions, citation entailment, abstention, latency and hosted requests. Independently check generated answers and extracted claims.
+5. Confirm the paper's research positioning with the supervisor and target journal. Make the code/data availability and licensing decisions, then insert the actual repository and release identifiers. Replace author placeholders only when the user is ready. Review originality and all quantitative claims against the actual experiment logs.
+
+IEEE disclosure requirement
+
+IEEE Access currently requires disclosure in the acknowledgments when AI systems generate manuscript text, figures, images or code; identify the system, affected sections and extent of use. Grammar-only editing has a different treatment. Because this task includes substantive manuscript generation, the submission will need an accurate disclosure even though it was omitted from the requested working draft. Do not submit this draft as if no assistance occurred. The authors should prepare a truthful statement describing Codex assistance with drafting and figure/analysis code, and identify any other assistance actually used. Do not assert author review, independent human annotation or experimental work that has not happened.
+
+Official policy and acceptance criteria
+https://ieeeaccess.ieee.org/authors/preparing-your-article/
+
+Reproducibility files
+
+figures/ contains editable SVG figures and 600 dpi PNGs.
+work/audited_results.json contains recomputed metrics and paired cluster-bootstrap intervals.
+work/audit_results.py reconstructs the principal analysis from existing reports.
+work/manuscript_content.py and work/build_manuscript.py contain the manuscript source and template-preserving build logic.
+work/reference_verification.json records each bibliography entry and its source URL.
+work/document_audit.json verifies author-block preservation, reference counts and package integrity.
+
+The original template, active models, source labels and historical evaluation reports were not edited. PDF and page-image files under work/ are layout QA artifacts, not submission deliverables.

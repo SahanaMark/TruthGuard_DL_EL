@@ -1,0 +1,318 @@
+{
+  "source_flags": "reports/pretrained_comparison_20261031/label_audit_flags.json",
+  "original_cases_unchanged": true,
+  "provisional_nei": 9,
+  "pending_review": 7,
+  "decisions": [
+    {
+      "id": "D0123",
+      "group": "AVL-HR-003:1.0:office_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 3 working days in a five-day workweek."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0124",
+      "group": "AVL-HR-003:1.0:office_days",
+      "variant": "oracle_full_section",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 3 working days in a five-day workweek. The team manager identifies common collaboration days before the start of the month. Office attendance means working from an approved company office or an approved customer site for at least half the scheduled workday. Merely recording entry at reception does not count as completing an office day.\n\nFor a week containing approved leave or a location-specific public holiday, the office-day requirement is prorated to scheduled working days and rounded down to the nearest whole day. The manager may require additional office presence for a documented workshop, customer visit or critical activity. Any increase should be communicated with reasonable notice. The ordinary minimum is not a guarantee that every other day will be approved for remote work."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0140",
+      "group": "AVL-HR-003:2.0:office_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 2 working days in a five-day workweek."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0141",
+      "group": "AVL-HR-003:2.0:office_days",
+      "variant": "oracle_full_section",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 2 working days in a five-day workweek. The team manager identifies common collaboration days before the start of the month. Office attendance means working from an approved company office or an approved customer site for at least half the scheduled workday. Merely recording entry at reception does not count as completing an office day.\n\nFor a week containing approved leave or a location-specific public holiday, the office-day requirement is prorated to scheduled working days and rounded down to the nearest whole day. The manager may require additional office presence for a documented workshop, customer visit or critical activity. Any increase should be communicated with reasonable notice. The ordinary minimum is not a guarantee that every other day will be approved for remote work."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0142",
+      "group": "AVL-HR-003:2.0:office_days",
+      "variant": "retrieved_primary_section",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "id": "74ebdcd8a71a34a2dc3571a978db6031114ee1bc58fe153f423ae7e27402cac7",
+          "title": "2 Standard office attendance",
+          "text": "## 2 Standard office attendance An eligible full-time employee normally attends an assigned office on at least 2 working days in a five-day workweek. The team manager identifies common collaboration days before the start of the month. Office attendance means working from an approved company office or an approved customer site for at least half the scheduled workday. Merely recording entry at reception does not count as completing an office day. For a week containing approved leave or a location-specific public holiday, the office-day requirement is prorated to scheduled working days and rounded down to the nearest whole day. The manager may require additional office presence for a documented workshop, customer visit or critical activity. Any increase should be communicated with reasonable notice. The ordinary minimum is not a guarantee that every other day will be approved for remote work.",
+          "source": "AVL-HR-003_v2.0.md",
+          "page": 1,
+          "section": "2 Standard office attendance",
+          "score": 0.6466823816299438,
+          "document_version_hash": "1d5c5dae3a1a2389a0ecb13df0d72f4805d66e67c95526ebb8ee026a4b3b74ce"
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0167",
+      "group": "AVL-HR-003:3.0:office_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 3 working days in a five-day workweek."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0168",
+      "group": "AVL-HR-003:3.0:office_days",
+      "variant": "oracle_full_section",
+      "original_expected": "contradicted",
+      "claim": "The ordinary full five-day week requires at least 5 office days.",
+      "evidence": [
+        {
+          "title": "2 Standard office attendance",
+          "text": "An eligible full-time employee normally attends an assigned office on at least 3 working days in a five-day workweek. The team manager identifies common collaboration days before the start of the month. Office attendance means working from an approved company office or an approved customer site for at least half the scheduled workday. Merely recording entry at reception does not count as completing an office day.\n\nFor a week containing approved leave or a location-specific public holiday, the office-day requirement is prorated to scheduled working days and rounded down to the nearest whole day. The manager may require additional office presence for a documented workshop, customer visit or critical activity. Any increase should be communicated with reasonable notice. The ordinary minimum is not a guarantee that every other day will be approved for remote work."
+        }
+      ],
+      "reason": "Minimum-threshold ambiguity: an at-least-N attendance statement does not alone rule out a stronger requirement; full policy context and ordinary/default wording need adjudication.",
+      "label_changed": false,
+      "review_outcome": "exclude_pending_independent_review",
+      "suggested_expected": null,
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0195",
+      "group": "AVL-SEC-004:1.0:link_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Anonymous public links are allowed for Confidential material if they expire quickly.",
+      "evidence": [
+        {
+          "title": "6 External sharing and approved tools",
+          "text": "The link must expire after no more than 14 calendar days unless the data owner and Information Security record an extension."
+        }
+      ],
+      "reason": "Selected short evidence gives link expiry, but the claim concerns anonymous public sharing. The explicit prohibition is elsewhere in the full section.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0221",
+      "group": "AVL-SEC-004:2.0:link_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Anonymous public links are allowed for Confidential material if they expire quickly.",
+      "evidence": [
+        {
+          "title": "6 External sharing and approved tools",
+          "text": "The link must expire after no more than 7 calendar days unless the data owner and Information Security record an extension."
+        }
+      ],
+      "reason": "Selected short evidence gives link expiry, but the claim concerns anonymous public sharing. The explicit prohibition is elsewhere in the full section.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0239",
+      "group": "AVL-SEC-004:3.0:link_days",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Anonymous public links are allowed for Confidential material if they expire quickly.",
+      "evidence": [
+        {
+          "title": "6 External sharing and approved tools",
+          "text": "The link must expire after no more than 3 calendar days unless the data owner and Information Security record an extension."
+        }
+      ],
+      "reason": "Selected short evidence gives link expiry, but the claim concerns anonymous public sharing. The explicit prohibition is elsewhere in the full section.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0311",
+      "group": "AVL-LD-006:1.0:service",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Mandatory security training must wait until discretionary learning service eligibility is met.",
+      "evidence": [
+        {
+          "title": "3 Service eligibility and required training",
+          "text": "An employee becomes eligible for discretionary externally funded learning after completing 6 calendar months of service."
+        }
+      ],
+      "reason": "Selected short evidence gives discretionary learning eligibility, while the negative claim concerns mandatory training. The mandatory-training exception is omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0315",
+      "group": "AVL-LD-006:1.0:recovery",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Every employee must automatically repay every learning cost when leaving.",
+      "evidence": [
+        {
+          "title": "8 Cancellations refunds and recovery agreements",
+          "text": "The maximum recovery window offered under this version is 6 calendar months after course completion."
+        }
+      ],
+      "reason": "Selected short evidence gives the recovery window, while the negative claim asserts automatic repayment for everybody. The separate-agreement and mandatory-training conditions are omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0334",
+      "group": "AVL-LD-006:2.0:service",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Mandatory security training must wait until discretionary learning service eligibility is met.",
+      "evidence": [
+        {
+          "title": "3 Service eligibility and required training",
+          "text": "An employee becomes eligible for discretionary externally funded learning after completing 3 calendar months of service."
+        }
+      ],
+      "reason": "Selected short evidence gives discretionary learning eligibility, while the negative claim concerns mandatory training. The mandatory-training exception is omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0341",
+      "group": "AVL-LD-006:2.0:recovery",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Every employee must automatically repay every learning cost when leaving.",
+      "evidence": [
+        {
+          "title": "8 Cancellations refunds and recovery agreements",
+          "text": "The maximum recovery window offered under this version is 9 calendar months after course completion."
+        }
+      ],
+      "reason": "Selected short evidence gives the recovery window, while the negative claim asserts automatic repayment for everybody. The separate-agreement and mandatory-training conditions are omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0355",
+      "group": "AVL-LD-006:3.0:service",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Mandatory security training must wait until discretionary learning service eligibility is met.",
+      "evidence": [
+        {
+          "title": "3 Service eligibility and required training",
+          "text": "An employee becomes eligible for discretionary externally funded learning after completing 3 calendar months of service."
+        }
+      ],
+      "reason": "Selected short evidence gives discretionary learning eligibility, while the negative claim concerns mandatory training. The mandatory-training exception is omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    },
+    {
+      "id": "D0359",
+      "group": "AVL-LD-006:3.0:recovery",
+      "variant": "oracle_source_sentence",
+      "original_expected": "contradicted",
+      "claim": "Every employee must automatically repay every learning cost when leaving.",
+      "evidence": [
+        {
+          "title": "8 Cancellations refunds and recovery agreements",
+          "text": "The maximum recovery window offered under this version is 12 calendar months after course completion."
+        }
+      ],
+      "reason": "Selected short evidence gives the recovery window, while the negative claim asserts automatic repayment for everybody. The separate-agreement and mandatory-training conditions are omitted.",
+      "label_changed": false,
+      "review_outcome": "provisional_nei_for_supplied_short_evidence",
+      "suggested_expected": "insufficient_evidence",
+      "authority": "agent review only; not independent adjudication",
+      "historical_label_changed": false
+    }
+  ]
+}

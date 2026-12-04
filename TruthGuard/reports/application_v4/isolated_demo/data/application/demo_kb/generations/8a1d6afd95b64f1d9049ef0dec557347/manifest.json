@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-20T18:24:49.832165+00:00",
+  "source_directory": "D:\\ONGOING_PROJECT\\TruthGuard\\data\\demo_cohort_corpus",
+  "embedding": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "normalization": "l2",
+    "device": "cpu"
+  },
+  "settings": {
+    "preprocessing": "sentence-pages-v1",
+    "target_words": 180,
+    "overlap_words": 30,
+    "token_limit": 256,
+    "pypdf": "6.21.4"
+  },
+  "documents": {
+    "leave-2022-future.md": {
+      "version": "27ed48846421960c21e8be68ad20820872ba934f299ebabc374830fb99c317f4",
+      "document_id": "9f9d22ca1b244140317ee45f",
+      "original": "27ed48846421960c21e8be68ad20820872ba934f299ebabc374830fb99c317f4.md"
+    },
+    "leave-2022-original.md": {
+      "version": "fd299d8efd9e28ffeb30e6ec068314108a2559dad8e9be0ac920070c823edfe6",
+      "document_id": "248cc935dc173c17df2b82c9",
+      "original": "fd299d8efd9e28ffeb30e6ec068314108a2559dad8e9be0ac920070c823edfe6.md"
+    },
+    "leave-2022-updated.md": {
+      "version": "f9ecb3e9c864921846a8065574be78cd51d99548d80236e54c89ca0a4d8bbc8f",
+      "document_id": "42bc62fdf2f75f1da5ed0c2d",
+      "original": "f9ecb3e9c864921846a8065574be78cd51d99548d80236e54c89ca0a4d8bbc8f.md"
+    },
+    "leave-2023-onward.md": {
+      "version": "d12efa085c3596f8f1d6275a8f343f7c3aea3ca079884c0434ac1fd176fce06c",
+      "document_id": "fa29a4f05e47328c06473e5f",
+      "original": "d12efa085c3596f8f1d6275a8f343f7c3aea3ca079884c0434ac1fd176fce06c.md"
+    },
+    "leave-default.md": {
+      "version": "7365fc4b555559f5204b7f5fda153b2aaa05673a74cda585c2d06c6c1b638b4a",
+      "document_id": "4364e6d9d67b0827e8420c88",
+      "original": "7365fc4b555559f5204b7f5fda153b2aaa05673a74cda585c2d06c6c1b638b4a.md"
+    }
+  },
+  "packages": {
+    "faiss-cpu": "1.10.0",
+    "sentence-transformers": "3.4.1",
+    "numpy": "2.5.4"
+  },
+  "sha256": {
+    "index.faiss": "d9a5e2bef2c6d6b1cb1e52d8643d0b7fa2ce7f4b5aa19ee7229dba5b00e2ba26",
+    "passages.sqlite": "aa98dc3f7b588a08805c1159a74736c3fd1c7baf50985349e130b82b61e3c0d3"
+  }
+}

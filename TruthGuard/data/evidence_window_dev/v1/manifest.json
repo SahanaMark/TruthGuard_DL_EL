@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "cases": 54,
+  "rule_groups": 18,
+  "label_counts": {
+    "supported": 18,
+    "contradicted": 18,
+    "insufficient_evidence": 18
+  },
+  "cases_sha256": "4d9400659936811727f39db335e8fc20cba30542491a05e60bb23d6e7bf8eadd",
+  "selector_sha256": "7b0c9fa308a618143a33d671f5ee52fa2a626126c987f15aa7b5d1925ddb4cb8",
+  "design": "Fresh authored development claims on previously inspected 2026 sources; not independent held-out domain evaluation.",
+  "frozen_before_first_inference": true,
+  "new_weights_or_temperature_fitting": false
+}

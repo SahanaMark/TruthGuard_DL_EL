@@ -1,0 +1,4 @@
+{
+  "verifier_folder": "configs/verifiers/vitaminc_base",
+  "rollback_verifier_folder": "models/deberta_verifier"
+}

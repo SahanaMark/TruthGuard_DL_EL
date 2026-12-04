@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+
+data/knowledge_base/
+data/documents/
+data/*_kb/
+data/application/
+.test-tmp/
+
+# Local model artifacts and generated paper working files
+other models/Final_Models/
+paper/work/
+~$*

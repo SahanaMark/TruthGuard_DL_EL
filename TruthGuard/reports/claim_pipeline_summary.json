@@ -1,0 +1,74 @@
+{
+  "stage": "C_claim_verification",
+  "tests_passed": 74,
+  "live_processing_status": "completed",
+  "evidence_selection": "top_ranked_source_section_whole_passages_v1",
+  "extraction": {
+    "prompt_version": "atomic-claims-v1",
+    "requested_model": "gemini-3.5-flash-lite",
+    "model_version": "gemini-3.5-flash-lite",
+    "usage": {
+      "cache_tokens_details": null,
+      "cached_content_token_count": null,
+      "candidates_token_count": 311,
+      "candidates_tokens_details": null,
+      "prompt_token_count": 354,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 354
+        }
+      ],
+      "thoughts_token_count": null,
+      "tool_use_prompt_token_count": null,
+      "tool_use_prompt_tokens_details": null,
+      "total_token_count": 665,
+      "traffic_type": null
+    }
+  },
+  "live_claims": [
+    {
+      "claim": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+      "label": "insufficient_evidence",
+      "probabilities": {
+        "contradicted": 0.07894556413618317,
+        "supported": 0.04096180499965176,
+        "insufficient_evidence": 0.8800926308641651
+      },
+      "source_sections": [
+        "AVL-FIN-002_v2.0.md | 3 Domestic accommodation limits"
+      ]
+    },
+    {
+      "claim": "The employee must submit the complete expense claim within 21 calendar days after the business trip ends.",
+      "label": "insufficient_evidence",
+      "probabilities": {
+        "contradicted": 0.04136564876622475,
+        "supported": 0.02157992036892299,
+        "insufficient_evidence": 0.9370544308648522
+      },
+      "source_sections": [
+        "AVL-FIN-002_v2.0.md | 7 Claim submission and evidence"
+      ]
+    }
+  ],
+  "offline_scenarios": [
+    {
+      "claim": "The standard domestic hotel reimbursement ceiling is INR 7500 per room per night, excluding separately itemized government taxes.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence"
+    },
+    {
+      "claim": "The standard domestic hotel reimbursement ceiling is INR 12000 per room per night, excluding separately itemized government taxes.",
+      "expected": "contradicted",
+      "predicted": "contradicted"
+    },
+    {
+      "claim": "Employee Mira Sen currently has exactly 17 unused annual leave days.",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence"
+    }
+  ],
+  "finding": "Pipeline completed, but the current model falsely predicts insufficient evidence on supported policy claims. Automatic correction remains disabled.",
+  "benchmark": false
+}

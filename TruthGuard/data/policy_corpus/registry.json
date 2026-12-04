@@ -1,0 +1,873 @@
+{
+  "schema_version": 1,
+  "organization": "AsterVale Analytics Private Limited",
+  "synthetic": true,
+  "current_reference_date": "2026-10-29",
+  "interval_convention": "start inclusive, end exclusive",
+  "documents": [
+    {
+      "policy_id": "AVL-HR-001",
+      "title": "Leave and Absence Policy",
+      "owner": "Head of People Operations",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the calendar year of the leave start date",
+      "path": "versions/AVL-HR-001/AVL-HR-001_v1.0.md",
+      "sha256": "e49874a5e1c0a8ba10ab2d4004361b1ac381f4692459c0283361e59f053d4ddb",
+      "word_count": 2107,
+      "rule_facts": [
+        {
+          "key": "annual_days",
+          "clause": "2",
+          "query": "How many paid annual leave days does a full-time regular employee receive for a complete leave year?",
+          "expected_answer": "20 days",
+          "supported_claim": "The full-year annual leave entitlement is 20 days.",
+          "contradicted_claim": "The full-year annual leave entitlement is 26 days."
+        },
+        {
+          "key": "notice_days",
+          "clause": "3",
+          "query": "What is the standard notice for planned annual leave lasting up to five working days?",
+          "expected_answer": "7 calendar days; emergency exceptions require documentation.",
+          "supported_claim": "Ordinary annual leave of up to five working days requires 7 calendar days of notice.",
+          "contradicted_claim": "Ordinary annual leave of up to five working days requires 10 calendar days of notice."
+        },
+        {
+          "key": "carry_days",
+          "clause": "4",
+          "query": "What is the maximum annual leave carry-forward for leave earned in this policy year?",
+          "expected_answer": "5 days, governed by the source-year policy.",
+          "supported_claim": "The ordinary annual leave carry-forward ceiling is 5 days.",
+          "contradicted_claim": "The ordinary annual leave carry-forward ceiling is 9 days."
+        },
+        {
+          "key": "sick_days",
+          "clause": "5",
+          "query": "How many paid sick leave days does a full-time employee receive each leave year?",
+          "expected_answer": "8 days",
+          "supported_claim": "The annual paid sick leave entitlement is 8 days.",
+          "contradicted_claim": "The annual paid sick leave entitlement is 12 days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-HR-001",
+      "title": "Leave and Absence Policy",
+      "owner": "Head of People Operations",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the calendar year of the leave start date",
+      "path": "versions/AVL-HR-001/AVL-HR-001_v2.0.md",
+      "sha256": "904b15868f12d3fd6f6d19c5462b8015eb05d64eda5d2cf47542862e8350bb6f",
+      "word_count": 2142,
+      "rule_facts": [
+        {
+          "key": "annual_days",
+          "clause": "2",
+          "query": "How many paid annual leave days does a full-time regular employee receive for a complete leave year?",
+          "expected_answer": "24 days",
+          "supported_claim": "The full-year annual leave entitlement is 24 days.",
+          "contradicted_claim": "The full-year annual leave entitlement is 30 days."
+        },
+        {
+          "key": "notice_days",
+          "clause": "3",
+          "query": "What is the standard notice for planned annual leave lasting up to five working days?",
+          "expected_answer": "10 calendar days; emergency exceptions require documentation.",
+          "supported_claim": "Ordinary annual leave of up to five working days requires 10 calendar days of notice.",
+          "contradicted_claim": "Ordinary annual leave of up to five working days requires 13 calendar days of notice."
+        },
+        {
+          "key": "carry_days",
+          "clause": "4",
+          "query": "What is the maximum annual leave carry-forward for leave earned in this policy year?",
+          "expected_answer": "8 days, governed by the source-year policy.",
+          "supported_claim": "The ordinary annual leave carry-forward ceiling is 8 days.",
+          "contradicted_claim": "The ordinary annual leave carry-forward ceiling is 12 days."
+        },
+        {
+          "key": "sick_days",
+          "clause": "5",
+          "query": "How many paid sick leave days does a full-time employee receive each leave year?",
+          "expected_answer": "10 days",
+          "supported_claim": "The annual paid sick leave entitlement is 10 days.",
+          "contradicted_claim": "The annual paid sick leave entitlement is 14 days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-HR-001",
+      "title": "Leave and Absence Policy",
+      "owner": "Head of People Operations",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the calendar year of the leave start date",
+      "path": "versions/AVL-HR-001/AVL-HR-001_v3.0.md",
+      "sha256": "469fb570749d7e79cba5a32ec65927ac9fd28b89bb116efb73b78cee30afd865",
+      "word_count": 2146,
+      "rule_facts": [
+        {
+          "key": "annual_days",
+          "clause": "2",
+          "query": "How many paid annual leave days does a full-time regular employee receive for a complete leave year?",
+          "expected_answer": "26 days",
+          "supported_claim": "The full-year annual leave entitlement is 26 days.",
+          "contradicted_claim": "The full-year annual leave entitlement is 32 days."
+        },
+        {
+          "key": "notice_days",
+          "clause": "3",
+          "query": "What is the standard notice for planned annual leave lasting up to five working days?",
+          "expected_answer": "14 calendar days; emergency exceptions require documentation.",
+          "supported_claim": "Ordinary annual leave of up to five working days requires 14 calendar days of notice.",
+          "contradicted_claim": "Ordinary annual leave of up to five working days requires 17 calendar days of notice."
+        },
+        {
+          "key": "carry_days",
+          "clause": "4",
+          "query": "What is the maximum annual leave carry-forward for leave earned in this policy year?",
+          "expected_answer": "10 days, governed by the source-year policy.",
+          "supported_claim": "The ordinary annual leave carry-forward ceiling is 10 days.",
+          "contradicted_claim": "The ordinary annual leave carry-forward ceiling is 14 days."
+        },
+        {
+          "key": "sick_days",
+          "clause": "5",
+          "query": "How many paid sick leave days does a full-time employee receive each leave year?",
+          "expected_answer": "12 days",
+          "supported_claim": "The annual paid sick leave entitlement is 12 days.",
+          "contradicted_claim": "The annual paid sick leave entitlement is 16 days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-FIN-002",
+      "title": "Business Travel and Expense Policy",
+      "owner": "Financial Controller",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the business trip start date",
+      "path": "versions/AVL-FIN-002/AVL-FIN-002_v1.0.md",
+      "sha256": "55e50c3ac1a8c040f67501fb9f00a40b3c171f8d1ff27f11c320904ba4aaac18",
+      "word_count": 2023,
+      "rule_facts": [
+        {
+          "key": "hotel",
+          "clause": "3",
+          "query": "What is the standard domestic hotel ceiling per room per night?",
+          "expected_answer": "INR 6000, excluding separately itemized government taxes; exceptions need prior approvals.",
+          "supported_claim": "The standard domestic hotel ceiling is INR 6000 per room per night before separately itemized government taxes.",
+          "contradicted_claim": "The standard domestic hotel ceiling is INR 8000 per room per night before separately itemized government taxes."
+        },
+        {
+          "key": "meal",
+          "clause": "4",
+          "query": "What is the actual-expense domestic meal ceiling for a complete business-travel day?",
+          "expected_answer": "INR 1200, including taxes and service charges, with receipts.",
+          "supported_claim": "The full-day domestic meal ceiling is INR 1200.",
+          "contradicted_claim": "The full-day domestic meal ceiling is INR 1700."
+        },
+        {
+          "key": "deadline",
+          "clause": "7",
+          "query": "How soon must an employee submit a complete expense claim after a business trip ends?",
+          "expected_answer": "30 calendar days after the business trip ends.",
+          "supported_claim": "The standard travel claim deadline is 30 calendar days after the trip ends.",
+          "contradicted_claim": "The standard travel claim deadline is 37 calendar days after the trip ends."
+        },
+        {
+          "key": "advance",
+          "clause": "6",
+          "query": "What percentage of an approved estimated trip cost may Finance advance?",
+          "expected_answer": "Up to 70 percent.",
+          "supported_claim": "Finance may advance up to 70 percent of the approved estimated reimbursable trip cost.",
+          "contradicted_claim": "Finance may advance 100 percent of the estimated trip cost as a standard entitlement."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-FIN-002",
+      "title": "Business Travel and Expense Policy",
+      "owner": "Financial Controller",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the business trip start date",
+      "path": "versions/AVL-FIN-002/AVL-FIN-002_v2.0.md",
+      "sha256": "b4518ca9a41a63d97775a6ba0ef88e123206f21920b9598e2b31d8a8bd5f09bf",
+      "word_count": 2084,
+      "rule_facts": [
+        {
+          "key": "hotel",
+          "clause": "3",
+          "query": "What is the standard domestic hotel ceiling per room per night?",
+          "expected_answer": "INR 7500, excluding separately itemized government taxes; exceptions need prior approvals.",
+          "supported_claim": "The standard domestic hotel ceiling is INR 7500 per room per night before separately itemized government taxes.",
+          "contradicted_claim": "The standard domestic hotel ceiling is INR 9500 per room per night before separately itemized government taxes."
+        },
+        {
+          "key": "meal",
+          "clause": "4",
+          "query": "What is the actual-expense domestic meal ceiling for a complete business-travel day?",
+          "expected_answer": "INR 1500, including taxes and service charges, with receipts.",
+          "supported_claim": "The full-day domestic meal ceiling is INR 1500.",
+          "contradicted_claim": "The full-day domestic meal ceiling is INR 2000."
+        },
+        {
+          "key": "deadline",
+          "clause": "7",
+          "query": "How soon must an employee submit a complete expense claim after a business trip ends?",
+          "expected_answer": "21 calendar days after the business trip ends.",
+          "supported_claim": "The standard travel claim deadline is 21 calendar days after the trip ends.",
+          "contradicted_claim": "The standard travel claim deadline is 28 calendar days after the trip ends."
+        },
+        {
+          "key": "advance",
+          "clause": "6",
+          "query": "What percentage of an approved estimated trip cost may Finance advance?",
+          "expected_answer": "Up to 80 percent.",
+          "supported_claim": "Finance may advance up to 80 percent of the approved estimated reimbursable trip cost.",
+          "contradicted_claim": "Finance may advance 100 percent of the estimated trip cost as a standard entitlement."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-FIN-002",
+      "title": "Business Travel and Expense Policy",
+      "owner": "Financial Controller",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the business trip start date",
+      "path": "versions/AVL-FIN-002/AVL-FIN-002_v3.0.md",
+      "sha256": "2227b0d0da914b549d9313ef543e4cbec20490ed7b7d772efeb97ca884ad69b5",
+      "word_count": 2079,
+      "rule_facts": [
+        {
+          "key": "hotel",
+          "clause": "3",
+          "query": "What is the standard domestic hotel ceiling per room per night?",
+          "expected_answer": "INR 8500, excluding separately itemized government taxes; exceptions need prior approvals.",
+          "supported_claim": "The standard domestic hotel ceiling is INR 8500 per room per night before separately itemized government taxes.",
+          "contradicted_claim": "The standard domestic hotel ceiling is INR 10500 per room per night before separately itemized government taxes."
+        },
+        {
+          "key": "meal",
+          "clause": "4",
+          "query": "What is the actual-expense domestic meal ceiling for a complete business-travel day?",
+          "expected_answer": "INR 1800, including taxes and service charges, with receipts.",
+          "supported_claim": "The full-day domestic meal ceiling is INR 1800.",
+          "contradicted_claim": "The full-day domestic meal ceiling is INR 2300."
+        },
+        {
+          "key": "deadline",
+          "clause": "7",
+          "query": "How soon must an employee submit a complete expense claim after a business trip ends?",
+          "expected_answer": "14 calendar days after the business trip ends.",
+          "supported_claim": "The standard travel claim deadline is 14 calendar days after the trip ends.",
+          "contradicted_claim": "The standard travel claim deadline is 21 calendar days after the trip ends."
+        },
+        {
+          "key": "advance",
+          "clause": "6",
+          "query": "What percentage of an approved estimated trip cost may Finance advance?",
+          "expected_answer": "Up to 80 percent.",
+          "supported_claim": "Finance may advance up to 80 percent of the approved estimated reimbursable trip cost.",
+          "contradicted_claim": "Finance may advance 100 percent of the estimated trip cost as a standard entitlement."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-HR-003",
+      "title": "Hybrid Work and Remote Working Policy",
+      "owner": "Head of People Operations",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the Monday starting the requested workweek",
+      "path": "versions/AVL-HR-003/AVL-HR-003_v1.0.md",
+      "sha256": "431c05886450b433e6afda6f2ab72c40a4303d4450ea034d20edb23e3eda01dc",
+      "word_count": 1993,
+      "rule_facts": [
+        {
+          "key": "office_days",
+          "clause": "2",
+          "query": "What is the ordinary minimum office attendance in a five-day week for an eligible full-time employee?",
+          "expected_answer": "3 working days; approved leave and public holidays trigger prorating.",
+          "supported_claim": "The ordinary full five-day week requires at least 3 office days.",
+          "contradicted_claim": "The ordinary full five-day week requires at least 5 office days."
+        },
+        {
+          "key": "notice",
+          "clause": "3",
+          "query": "How much notice is required to request a recurring hybrid pattern?",
+          "expected_answer": "5 working days before the first affected workweek.",
+          "supported_claim": "A recurring hybrid request requires 5 working days of notice.",
+          "contradicted_claim": "A recurring hybrid request requires 9 working days of notice."
+        },
+        {
+          "key": "equipment",
+          "clause": "6",
+          "query": "What is the approved home-workstation reimbursement ceiling and its period?",
+          "expected_answer": "Up to INR 12000 during a rolling 24-month period, subject to approval and existing spending.",
+          "supported_claim": "The home-workstation ceiling is INR 12000 per rolling 24-month period.",
+          "contradicted_claim": "The home-workstation ceiling is INR 12000 every calendar month."
+        },
+        {
+          "key": "workaway",
+          "clause": "5",
+          "query": "How many temporary work-away days within India are permitted per calendar year?",
+          "expected_answer": "Up to 10 working days with prior manager approval.",
+          "supported_claim": "Temporary work away within India is limited to 10 working days annually.",
+          "contradicted_claim": "Temporary work away within India is limited to 20 working days annually."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-HR-003",
+      "title": "Hybrid Work and Remote Working Policy",
+      "owner": "Head of People Operations",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the Monday starting the requested workweek",
+      "path": "versions/AVL-HR-003/AVL-HR-003_v2.0.md",
+      "sha256": "1d5c5dae3a1a2389a0ecb13df0d72f4805d66e67c95526ebb8ee026a4b3b74ce",
+      "word_count": 2076,
+      "rule_facts": [
+        {
+          "key": "office_days",
+          "clause": "2",
+          "query": "What is the ordinary minimum office attendance in a five-day week for an eligible full-time employee?",
+          "expected_answer": "2 working days; approved leave and public holidays trigger prorating.",
+          "supported_claim": "The ordinary full five-day week requires at least 2 office days.",
+          "contradicted_claim": "The ordinary full five-day week requires at least 5 office days."
+        },
+        {
+          "key": "notice",
+          "clause": "3",
+          "query": "How much notice is required to request a recurring hybrid pattern?",
+          "expected_answer": "7 working days before the first affected workweek.",
+          "supported_claim": "A recurring hybrid request requires 7 working days of notice.",
+          "contradicted_claim": "A recurring hybrid request requires 11 working days of notice."
+        },
+        {
+          "key": "equipment",
+          "clause": "6",
+          "query": "What is the approved home-workstation reimbursement ceiling and its period?",
+          "expected_answer": "Up to INR 18000 during a rolling 24-month period, subject to approval and existing spending.",
+          "supported_claim": "The home-workstation ceiling is INR 18000 per rolling 24-month period.",
+          "contradicted_claim": "The home-workstation ceiling is INR 18000 every calendar month."
+        },
+        {
+          "key": "workaway",
+          "clause": "5",
+          "query": "How many temporary work-away days within India are permitted per calendar year?",
+          "expected_answer": "Up to 15 working days with prior manager approval.",
+          "supported_claim": "Temporary work away within India is limited to 15 working days annually.",
+          "contradicted_claim": "Temporary work away within India is limited to 25 working days annually."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-HR-003",
+      "title": "Hybrid Work and Remote Working Policy",
+      "owner": "Head of People Operations",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the Monday starting the requested workweek",
+      "path": "versions/AVL-HR-003/AVL-HR-003_v3.0.md",
+      "sha256": "49724e86c17ab30d5ba3ff336653aaed85fd261dfe0a50972b8a5595df084205",
+      "word_count": 2080,
+      "rule_facts": [
+        {
+          "key": "office_days",
+          "clause": "2",
+          "query": "What is the ordinary minimum office attendance in a five-day week for an eligible full-time employee?",
+          "expected_answer": "3 working days; approved leave and public holidays trigger prorating.",
+          "supported_claim": "The ordinary full five-day week requires at least 3 office days.",
+          "contradicted_claim": "The ordinary full five-day week requires at least 5 office days."
+        },
+        {
+          "key": "notice",
+          "clause": "3",
+          "query": "How much notice is required to request a recurring hybrid pattern?",
+          "expected_answer": "10 working days before the first affected workweek.",
+          "supported_claim": "A recurring hybrid request requires 10 working days of notice.",
+          "contradicted_claim": "A recurring hybrid request requires 14 working days of notice."
+        },
+        {
+          "key": "equipment",
+          "clause": "6",
+          "query": "What is the approved home-workstation reimbursement ceiling and its period?",
+          "expected_answer": "Up to INR 20000 during a rolling 24-month period, subject to approval and existing spending.",
+          "supported_claim": "The home-workstation ceiling is INR 20000 per rolling 24-month period.",
+          "contradicted_claim": "The home-workstation ceiling is INR 20000 every calendar month."
+        },
+        {
+          "key": "workaway",
+          "clause": "5",
+          "query": "How many temporary work-away days within India are permitted per calendar year?",
+          "expected_answer": "Up to 12 working days with prior manager approval.",
+          "supported_claim": "Temporary work away within India is limited to 12 working days annually.",
+          "contradicted_claim": "Temporary work away within India is limited to 22 working days annually."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-SEC-004",
+      "title": "Information Security and Data Handling Policy",
+      "owner": "Chief Information Security Officer",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the event discovery time for incidents and the action date for access or sharing",
+      "path": "versions/AVL-SEC-004/AVL-SEC-004_v1.0.md",
+      "sha256": "88c38fc0f2bbf881d833b80759ea56753e4d16d2ca6ffdf93596622ef0a01011",
+      "word_count": 2075,
+      "rule_facts": [
+        {
+          "key": "incident_hours",
+          "clause": "7",
+          "query": "What is the maximum internal interval to report a suspected security incident after discovery?",
+          "expected_answer": "4 elapsed hours; report as soon as possible, including weekends.",
+          "supported_claim": "A suspected security incident must be reported within 4 elapsed hours of discovery.",
+          "contradicted_claim": "A suspected security incident can wait 12 elapsed hours after discovery before reporting."
+        },
+        {
+          "key": "review_days",
+          "clause": "4",
+          "query": "How often must standard business-system access be reviewed?",
+          "expected_answer": "At least every 90 calendar days; privileged access remains every 30 days.",
+          "supported_claim": "Standard business-system access must be reviewed at least every 90 calendar days.",
+          "contradicted_claim": "Standard business-system access must be reviewed only every 180 calendar days."
+        },
+        {
+          "key": "lock_minutes",
+          "clause": "5",
+          "query": "What is the maximum automatic device inactivity lock interval?",
+          "expected_answer": "15 minutes; manually lock sooner when leaving the device.",
+          "supported_claim": "The maximum automatic inactivity lock interval is 15 minutes.",
+          "contradicted_claim": "The maximum automatic inactivity lock interval is 30 minutes."
+        },
+        {
+          "key": "link_days",
+          "clause": "6",
+          "query": "What is the ordinary maximum lifetime of a Confidential external sharing link?",
+          "expected_answer": "14 calendar days; named recipients and recorded approvals are required.",
+          "supported_claim": "The ordinary Confidential external sharing link expires within 14 calendar days.",
+          "contradicted_claim": "Anonymous public links are allowed for Confidential material if they expire quickly."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-SEC-004",
+      "title": "Information Security and Data Handling Policy",
+      "owner": "Chief Information Security Officer",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the event discovery time for incidents and the action date for access or sharing",
+      "path": "versions/AVL-SEC-004/AVL-SEC-004_v2.0.md",
+      "sha256": "2cf1d2bba7a378ec545dc485f9d8a1d61e46509fa0611534fd98e5fcb4e5f1a7",
+      "word_count": 2154,
+      "rule_facts": [
+        {
+          "key": "incident_hours",
+          "clause": "7",
+          "query": "What is the maximum internal interval to report a suspected security incident after discovery?",
+          "expected_answer": "2 elapsed hours; report as soon as possible, including weekends.",
+          "supported_claim": "A suspected security incident must be reported within 2 elapsed hours of discovery.",
+          "contradicted_claim": "A suspected security incident can wait 10 elapsed hours after discovery before reporting."
+        },
+        {
+          "key": "review_days",
+          "clause": "4",
+          "query": "How often must standard business-system access be reviewed?",
+          "expected_answer": "At least every 60 calendar days; privileged access remains every 30 days.",
+          "supported_claim": "Standard business-system access must be reviewed at least every 60 calendar days.",
+          "contradicted_claim": "Standard business-system access must be reviewed only every 150 calendar days."
+        },
+        {
+          "key": "lock_minutes",
+          "clause": "5",
+          "query": "What is the maximum automatic device inactivity lock interval?",
+          "expected_answer": "10 minutes; manually lock sooner when leaving the device.",
+          "supported_claim": "The maximum automatic inactivity lock interval is 10 minutes.",
+          "contradicted_claim": "The maximum automatic inactivity lock interval is 25 minutes."
+        },
+        {
+          "key": "link_days",
+          "clause": "6",
+          "query": "What is the ordinary maximum lifetime of a Confidential external sharing link?",
+          "expected_answer": "7 calendar days; named recipients and recorded approvals are required.",
+          "supported_claim": "The ordinary Confidential external sharing link expires within 7 calendar days.",
+          "contradicted_claim": "Anonymous public links are allowed for Confidential material if they expire quickly."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-SEC-004",
+      "title": "Information Security and Data Handling Policy",
+      "owner": "Chief Information Security Officer",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the event discovery time for incidents and the action date for access or sharing",
+      "path": "versions/AVL-SEC-004/AVL-SEC-004_v3.0.md",
+      "sha256": "fb67572989b4b094b784c13f389ead06375da844eacc5d7d9472da5792d72565",
+      "word_count": 2158,
+      "rule_facts": [
+        {
+          "key": "incident_hours",
+          "clause": "7",
+          "query": "What is the maximum internal interval to report a suspected security incident after discovery?",
+          "expected_answer": "1 elapsed hours; report as soon as possible, including weekends.",
+          "supported_claim": "A suspected security incident must be reported within 1 elapsed hours of discovery.",
+          "contradicted_claim": "A suspected security incident can wait 9 elapsed hours after discovery before reporting."
+        },
+        {
+          "key": "review_days",
+          "clause": "4",
+          "query": "How often must standard business-system access be reviewed?",
+          "expected_answer": "At least every 30 calendar days; privileged access remains every 30 days.",
+          "supported_claim": "Standard business-system access must be reviewed at least every 30 calendar days.",
+          "contradicted_claim": "Standard business-system access must be reviewed only every 120 calendar days."
+        },
+        {
+          "key": "lock_minutes",
+          "clause": "5",
+          "query": "What is the maximum automatic device inactivity lock interval?",
+          "expected_answer": "5 minutes; manually lock sooner when leaving the device.",
+          "supported_claim": "The maximum automatic inactivity lock interval is 5 minutes.",
+          "contradicted_claim": "The maximum automatic inactivity lock interval is 20 minutes."
+        },
+        {
+          "key": "link_days",
+          "clause": "6",
+          "query": "What is the ordinary maximum lifetime of a Confidential external sharing link?",
+          "expected_answer": "3 calendar days; named recipients and recorded approvals are required.",
+          "supported_claim": "The ordinary Confidential external sharing link expires within 3 calendar days.",
+          "contradicted_claim": "Anonymous public links are allowed for Confidential material if they expire quickly."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-PROC-005",
+      "title": "Procurement and Supplier Governance Policy",
+      "owner": "Head of Procurement",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the requisition submission date, with a 30-day validity limit on approvals",
+      "path": "versions/AVL-PROC-005/AVL-PROC-005_v1.0.md",
+      "sha256": "b9844887ea98bf1b3d1fc80e4642051016a429d6fbf963754d80dba08fa21595",
+      "word_count": 1970,
+      "rule_facts": [
+        {
+          "key": "quotes",
+          "clause": "3",
+          "query": "At what aggregated purchase commitment are three comparable written quotations required?",
+          "expected_answer": "INR 50000 or more, on total commitment excluding separately itemized recoverable taxes.",
+          "supported_claim": "Three written quotations are required at commitments of INR 50000 or more.",
+          "contradicted_claim": "Three written quotations are required only above INR 100000."
+        },
+        {
+          "key": "cfo",
+          "clause": "4",
+          "query": "At what total purchase commitment is Chief Financial Officer approval additionally required?",
+          "expected_answer": "INR 250000 or more, with inclusive thresholds.",
+          "supported_claim": "CFO approval is additionally required at INR 250000 or more.",
+          "contradicted_claim": "CFO approval is required only above INR 350000."
+        },
+        {
+          "key": "po",
+          "clause": "5",
+          "query": "At what amount is an approved purchase order required before supplier work starts?",
+          "expected_answer": "INR 25000 or more.",
+          "supported_claim": "A purchase order is required before supplier work begins for purchases of INR 25000 or more.",
+          "contradicted_claim": "A purchase order can routinely be issued after work starts for purchases of INR 25000 or more."
+        },
+        {
+          "key": "emergency",
+          "clause": "8",
+          "query": "How quickly must an emergency purchase be documented after commitment?",
+          "expected_answer": "Within 2 working day(s); this is retrospective exception documentation.",
+          "supported_claim": "Emergency purchase records must be completed within 2 working day(s).",
+          "contradicted_claim": "Emergency purchase records can wait 7 working days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-PROC-005",
+      "title": "Procurement and Supplier Governance Policy",
+      "owner": "Head of Procurement",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the requisition submission date, with a 30-day validity limit on approvals",
+      "path": "versions/AVL-PROC-005/AVL-PROC-005_v2.0.md",
+      "sha256": "cf4e73ab517408a1f53806acda547fa2baa92c31b8916f3e4011b6aca6ba09cb",
+      "word_count": 2033,
+      "rule_facts": [
+        {
+          "key": "quotes",
+          "clause": "3",
+          "query": "At what aggregated purchase commitment are three comparable written quotations required?",
+          "expected_answer": "INR 40000 or more, on total commitment excluding separately itemized recoverable taxes.",
+          "supported_claim": "Three written quotations are required at commitments of INR 40000 or more.",
+          "contradicted_claim": "Three written quotations are required only above INR 90000."
+        },
+        {
+          "key": "cfo",
+          "clause": "4",
+          "query": "At what total purchase commitment is Chief Financial Officer approval additionally required?",
+          "expected_answer": "INR 200000 or more, with inclusive thresholds.",
+          "supported_claim": "CFO approval is additionally required at INR 200000 or more.",
+          "contradicted_claim": "CFO approval is required only above INR 300000."
+        },
+        {
+          "key": "po",
+          "clause": "5",
+          "query": "At what amount is an approved purchase order required before supplier work starts?",
+          "expected_answer": "INR 20000 or more.",
+          "supported_claim": "A purchase order is required before supplier work begins for purchases of INR 20000 or more.",
+          "contradicted_claim": "A purchase order can routinely be issued after work starts for purchases of INR 20000 or more."
+        },
+        {
+          "key": "emergency",
+          "clause": "8",
+          "query": "How quickly must an emergency purchase be documented after commitment?",
+          "expected_answer": "Within 1 working day(s); this is retrospective exception documentation.",
+          "supported_claim": "Emergency purchase records must be completed within 1 working day(s).",
+          "contradicted_claim": "Emergency purchase records can wait 6 working days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-PROC-005",
+      "title": "Procurement and Supplier Governance Policy",
+      "owner": "Head of Procurement",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the requisition submission date, with a 30-day validity limit on approvals",
+      "path": "versions/AVL-PROC-005/AVL-PROC-005_v3.0.md",
+      "sha256": "eb1eba05d47adac5b287975997b958980b39a1769bfbc9c5d738bc3b8dc36b05",
+      "word_count": 2016,
+      "rule_facts": [
+        {
+          "key": "quotes",
+          "clause": "3",
+          "query": "At what aggregated purchase commitment are three comparable written quotations required?",
+          "expected_answer": "INR 30000 or more, on total commitment excluding separately itemized recoverable taxes.",
+          "supported_claim": "Three written quotations are required at commitments of INR 30000 or more.",
+          "contradicted_claim": "Three written quotations are required only above INR 80000."
+        },
+        {
+          "key": "cfo",
+          "clause": "4",
+          "query": "At what total purchase commitment is Chief Financial Officer approval additionally required?",
+          "expected_answer": "INR 150000 or more, with inclusive thresholds.",
+          "supported_claim": "CFO approval is additionally required at INR 150000 or more.",
+          "contradicted_claim": "CFO approval is required only above INR 250000."
+        },
+        {
+          "key": "po",
+          "clause": "5",
+          "query": "At what amount is an approved purchase order required before supplier work starts?",
+          "expected_answer": "INR 15000 or more.",
+          "supported_claim": "A purchase order is required before supplier work begins for purchases of INR 15000 or more.",
+          "contradicted_claim": "A purchase order can routinely be issued after work starts for purchases of INR 15000 or more."
+        },
+        {
+          "key": "emergency",
+          "clause": "8",
+          "query": "How quickly must an emergency purchase be documented after commitment?",
+          "expected_answer": "Within 1 working day(s); this is retrospective exception documentation.",
+          "supported_claim": "Emergency purchase records must be completed within 1 working day(s).",
+          "contradicted_claim": "Emergency purchase records can wait 6 working days."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-LD-006",
+      "title": "Learning and Professional Development Policy",
+      "owner": "Head of Learning and Development",
+      "version": "1.0",
+      "effective_from": "2025-01-01",
+      "effective_until_exclusive": "2026-01-01",
+      "published_on": "2024-12-15",
+      "approved_on": "2024-12-10",
+      "selection_anchor": "the complete learning application submission date",
+      "path": "versions/AVL-LD-006/AVL-LD-006_v1.0.md",
+      "sha256": "a6f0130f6c2a7e6184250a2eb1954baf60ead69906d4fad81e94b9788884a281",
+      "word_count": 2028,
+      "rule_facts": [
+        {
+          "key": "budget",
+          "clause": "2",
+          "query": "What is the annual individual discretionary learning ceiling for a full-time employee?",
+          "expected_answer": "INR 20000; no carry-forward and approval is required.",
+          "supported_claim": "The full-time annual individual learning ceiling is INR 20000.",
+          "contradicted_claim": "The full-time annual individual learning ceiling is INR 35000."
+        },
+        {
+          "key": "notice",
+          "clause": "4",
+          "query": "How much advance notice is needed for a complete discretionary learning application?",
+          "expected_answer": "10 working days before the activity starts.",
+          "supported_claim": "A complete learning application normally needs 10 working days of notice.",
+          "contradicted_claim": "A complete learning application normally needs only 2 working days of notice."
+        },
+        {
+          "key": "service",
+          "clause": "3",
+          "query": "How much service is needed for discretionary external learning eligibility?",
+          "expected_answer": "6 calendar months, with recorded role-critical exceptions; mandatory training is excluded.",
+          "supported_claim": "Discretionary external learning normally requires 6 calendar months of service.",
+          "contradicted_claim": "Mandatory security training must wait until discretionary learning service eligibility is met."
+        },
+        {
+          "key": "recovery",
+          "clause": "8",
+          "query": "What is the maximum recovery window that may be offered in a separate high-cost learning agreement?",
+          "expected_answer": "6 calendar months after completion; only a separate signed agreement can create a duty.",
+          "supported_claim": "The maximum discretionary learning recovery window offered is 6 calendar months after completion.",
+          "contradicted_claim": "Every employee must automatically repay every learning cost when leaving."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-LD-006",
+      "title": "Learning and Professional Development Policy",
+      "owner": "Head of Learning and Development",
+      "version": "2.0",
+      "effective_from": "2026-01-01",
+      "effective_until_exclusive": "2027-01-01",
+      "published_on": "2025-12-15",
+      "approved_on": "2025-12-10",
+      "selection_anchor": "the complete learning application submission date",
+      "path": "versions/AVL-LD-006/AVL-LD-006_v2.0.md",
+      "sha256": "ee5f6bd54ecc30bbf5f85ffdf38528da1fbd9d875a24e0fd7bc155efcbc84013",
+      "word_count": 2109,
+      "rule_facts": [
+        {
+          "key": "budget",
+          "clause": "2",
+          "query": "What is the annual individual discretionary learning ceiling for a full-time employee?",
+          "expected_answer": "INR 30000; no carry-forward and approval is required.",
+          "supported_claim": "The full-time annual individual learning ceiling is INR 30000.",
+          "contradicted_claim": "The full-time annual individual learning ceiling is INR 45000."
+        },
+        {
+          "key": "notice",
+          "clause": "4",
+          "query": "How much advance notice is needed for a complete discretionary learning application?",
+          "expected_answer": "15 working days before the activity starts.",
+          "supported_claim": "A complete learning application normally needs 15 working days of notice.",
+          "contradicted_claim": "A complete learning application normally needs only 7 working days of notice."
+        },
+        {
+          "key": "service",
+          "clause": "3",
+          "query": "How much service is needed for discretionary external learning eligibility?",
+          "expected_answer": "3 calendar months, with recorded role-critical exceptions; mandatory training is excluded.",
+          "supported_claim": "Discretionary external learning normally requires 3 calendar months of service.",
+          "contradicted_claim": "Mandatory security training must wait until discretionary learning service eligibility is met."
+        },
+        {
+          "key": "recovery",
+          "clause": "8",
+          "query": "What is the maximum recovery window that may be offered in a separate high-cost learning agreement?",
+          "expected_answer": "9 calendar months after completion; only a separate signed agreement can create a duty.",
+          "supported_claim": "The maximum discretionary learning recovery window offered is 9 calendar months after completion.",
+          "contradicted_claim": "Every employee must automatically repay every learning cost when leaving."
+        }
+      ]
+    },
+    {
+      "policy_id": "AVL-LD-006",
+      "title": "Learning and Professional Development Policy",
+      "owner": "Head of Learning and Development",
+      "version": "3.0",
+      "effective_from": "2027-01-01",
+      "effective_until_exclusive": null,
+      "published_on": "2026-10-15",
+      "approved_on": "2026-10-01",
+      "selection_anchor": "the complete learning application submission date",
+      "path": "versions/AVL-LD-006/AVL-LD-006_v3.0.md",
+      "sha256": "4a57c16056f332b31e6974cda2afabbcf06f4a8ed79aa842cb4795e244a26aa0",
+      "word_count": 2088,
+      "rule_facts": [
+        {
+          "key": "budget",
+          "clause": "2",
+          "query": "What is the annual individual discretionary learning ceiling for a full-time employee?",
+          "expected_answer": "INR 40000; no carry-forward and approval is required.",
+          "supported_claim": "The full-time annual individual learning ceiling is INR 40000.",
+          "contradicted_claim": "The full-time annual individual learning ceiling is INR 55000."
+        },
+        {
+          "key": "notice",
+          "clause": "4",
+          "query": "How much advance notice is needed for a complete discretionary learning application?",
+          "expected_answer": "20 working days before the activity starts.",
+          "supported_claim": "A complete learning application normally needs 20 working days of notice.",
+          "contradicted_claim": "A complete learning application normally needs only 12 working days of notice."
+        },
+        {
+          "key": "service",
+          "clause": "3",
+          "query": "How much service is needed for discretionary external learning eligibility?",
+          "expected_answer": "3 calendar months, with recorded role-critical exceptions; mandatory training is excluded.",
+          "supported_claim": "Discretionary external learning normally requires 3 calendar months of service.",
+          "contradicted_claim": "Mandatory security training must wait until discretionary learning service eligibility is met."
+        },
+        {
+          "key": "recovery",
+          "clause": "8",
+          "query": "What is the maximum recovery window that may be offered in a separate high-cost learning agreement?",
+          "expected_answer": "12 calendar months after completion; only a separate signed agreement can create a duty.",
+          "supported_claim": "The maximum discretionary learning recovery window offered is 12 calendar months after completion.",
+          "contradicted_claim": "Every employee must automatically repay every learning cost when leaving."
+        }
+      ]
+    }
+  ]
+}

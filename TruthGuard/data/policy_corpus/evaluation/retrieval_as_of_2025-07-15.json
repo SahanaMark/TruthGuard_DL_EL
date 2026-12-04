@@ -1,0 +1,266 @@
+[
+  {
+    "query": "As of 2025-07-15, what is the standard domestic hotel ceiling per room per night?",
+    "relevant": [
+      {
+        "source": "AVL-FIN-002_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "3",
+    "expected_answer": "INR 6000, excluding separately itemized government taxes; exceptions need prior approvals."
+  },
+  {
+    "query": "As of 2025-07-15, what is the actual-expense domestic meal ceiling for a complete business-travel day?",
+    "relevant": [
+      {
+        "source": "AVL-FIN-002_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "4",
+    "expected_answer": "INR 1200, including taxes and service charges, with receipts."
+  },
+  {
+    "query": "As of 2025-07-15, how soon must an employee submit a complete expense claim after a business trip ends?",
+    "relevant": [
+      {
+        "source": "AVL-FIN-002_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "7",
+    "expected_answer": "30 calendar days after the business trip ends."
+  },
+  {
+    "query": "As of 2025-07-15, what percentage of an approved estimated trip cost may Finance advance?",
+    "relevant": [
+      {
+        "source": "AVL-FIN-002_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "6",
+    "expected_answer": "Up to 70 percent."
+  },
+  {
+    "query": "As of 2025-07-15, how many paid annual leave days does a full-time regular employee receive for a complete leave year?",
+    "relevant": [
+      {
+        "source": "AVL-HR-001_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "2",
+    "expected_answer": "20 days"
+  },
+  {
+    "query": "As of 2025-07-15, what is the standard notice for planned annual leave lasting up to five working days?",
+    "relevant": [
+      {
+        "source": "AVL-HR-001_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "3",
+    "expected_answer": "7 calendar days; emergency exceptions require documentation."
+  },
+  {
+    "query": "As of 2025-07-15, what is the maximum annual leave carry-forward for leave earned in this policy year?",
+    "relevant": [
+      {
+        "source": "AVL-HR-001_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "4",
+    "expected_answer": "5 days, governed by the source-year policy."
+  },
+  {
+    "query": "As of 2025-07-15, how many paid sick leave days does a full-time employee receive each leave year?",
+    "relevant": [
+      {
+        "source": "AVL-HR-001_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "5",
+    "expected_answer": "8 days"
+  },
+  {
+    "query": "As of 2025-07-15, what is the ordinary minimum office attendance in a five-day week for an eligible full-time employee?",
+    "relevant": [
+      {
+        "source": "AVL-HR-003_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "2",
+    "expected_answer": "3 working days; approved leave and public holidays trigger prorating."
+  },
+  {
+    "query": "As of 2025-07-15, how much notice is required to request a recurring hybrid pattern?",
+    "relevant": [
+      {
+        "source": "AVL-HR-003_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "3",
+    "expected_answer": "5 working days before the first affected workweek."
+  },
+  {
+    "query": "As of 2025-07-15, what is the approved home-workstation reimbursement ceiling and its period?",
+    "relevant": [
+      {
+        "source": "AVL-HR-003_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "6",
+    "expected_answer": "Up to INR 12000 during a rolling 24-month period, subject to approval and existing spending."
+  },
+  {
+    "query": "As of 2025-07-15, how many temporary work-away days within India are permitted per calendar year?",
+    "relevant": [
+      {
+        "source": "AVL-HR-003_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "5",
+    "expected_answer": "Up to 10 working days with prior manager approval."
+  },
+  {
+    "query": "As of 2025-07-15, what is the annual individual discretionary learning ceiling for a full-time employee?",
+    "relevant": [
+      {
+        "source": "AVL-LD-006_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "2",
+    "expected_answer": "INR 20000; no carry-forward and approval is required."
+  },
+  {
+    "query": "As of 2025-07-15, how much advance notice is needed for a complete discretionary learning application?",
+    "relevant": [
+      {
+        "source": "AVL-LD-006_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "4",
+    "expected_answer": "10 working days before the activity starts."
+  },
+  {
+    "query": "As of 2025-07-15, how much service is needed for discretionary external learning eligibility?",
+    "relevant": [
+      {
+        "source": "AVL-LD-006_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "3",
+    "expected_answer": "6 calendar months, with recorded role-critical exceptions; mandatory training is excluded."
+  },
+  {
+    "query": "As of 2025-07-15, what is the maximum recovery window that may be offered in a separate high-cost learning agreement?",
+    "relevant": [
+      {
+        "source": "AVL-LD-006_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "8",
+    "expected_answer": "6 calendar months after completion; only a separate signed agreement can create a duty."
+  },
+  {
+    "query": "As of 2025-07-15, at what aggregated purchase commitment are three comparable written quotations required?",
+    "relevant": [
+      {
+        "source": "AVL-PROC-005_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "3",
+    "expected_answer": "INR 50000 or more, on total commitment excluding separately itemized recoverable taxes."
+  },
+  {
+    "query": "As of 2025-07-15, at what total purchase commitment is Chief Financial Officer approval additionally required?",
+    "relevant": [
+      {
+        "source": "AVL-PROC-005_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "4",
+    "expected_answer": "INR 250000 or more, with inclusive thresholds."
+  },
+  {
+    "query": "As of 2025-07-15, at what amount is an approved purchase order required before supplier work starts?",
+    "relevant": [
+      {
+        "source": "AVL-PROC-005_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "5",
+    "expected_answer": "INR 25000 or more."
+  },
+  {
+    "query": "As of 2025-07-15, how quickly must an emergency purchase be documented after commitment?",
+    "relevant": [
+      {
+        "source": "AVL-PROC-005_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "8",
+    "expected_answer": "Within 2 working day(s); this is retrospective exception documentation."
+  },
+  {
+    "query": "As of 2025-07-15, what is the maximum internal interval to report a suspected security incident after discovery?",
+    "relevant": [
+      {
+        "source": "AVL-SEC-004_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "7",
+    "expected_answer": "4 elapsed hours; report as soon as possible, including weekends."
+  },
+  {
+    "query": "As of 2025-07-15, how often must standard business-system access be reviewed?",
+    "relevant": [
+      {
+        "source": "AVL-SEC-004_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "4",
+    "expected_answer": "At least every 90 calendar days; privileged access remains every 30 days."
+  },
+  {
+    "query": "As of 2025-07-15, what is the maximum automatic device inactivity lock interval?",
+    "relevant": [
+      {
+        "source": "AVL-SEC-004_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "5",
+    "expected_answer": "15 minutes; manually lock sooner when leaving the device."
+  },
+  {
+    "query": "As of 2025-07-15, what is the ordinary maximum lifetime of a Confidential external sharing link?",
+    "relevant": [
+      {
+        "source": "AVL-SEC-004_v1.0.md",
+        "page": 1
+      }
+    ],
+    "expected_section": "6",
+    "expected_answer": "14 calendar days; named recipients and recorded approvals are required."
+  }
+]

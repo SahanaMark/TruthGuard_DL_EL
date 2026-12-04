@@ -1,0 +1,9 @@
+{
+  "claim": "The workshop took place in June.",
+  "evidence": [
+    {
+      "title": "Workshop notes",
+      "text": "The workshop took place on June 12, 2024."
+    }
+  ]
+}
